@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跨境电商爆款挖掘 · 每日推荐</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f7f9;color:#1c1e21;line-height:1.55}
+  header{background:#111827;color:#fff;padding:20px 16px}
+  header h1{margin:0 0 6px;font-size:22px}
+  header .meta{font-size:13px;opacity:.85}
+  header .summary{margin-top:10px;font-size:14px;background:rgba(255,255,255,.08);padding:10px 12px;border-radius:10px}
+  main{max-width:1080px;margin:0 auto;padding:16px 12px 48px}
+  section{margin-top:26px}
+  h2{font-size:18px;margin:0 0 12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .card img{width:100%;height:200px;object-fit:cover;display:block;cursor:zoom-in;background:#e5e7eb}
+  .noimg{height:200px;display:flex;align-items:center;justify-content:center;color:#9ca3af;background:#eef0f3;font-size:13px}
+  .body{padding:12px 14px}
+  .title{font-weight:700;font-size:15px}
+  .badges{margin:6px 0;display:flex;flex-wrap:wrap;gap:6px}
+  .badge{font-size:12px;background:#eef2ff;color:#3730a3;border-radius:999px;padding:2px 9px}
+  .badge.score{background:#fef3c7;color:#92400e;font-weight:700}
+  .badge.price{background:#dcfce7;color:#166534;font-weight:700}
+  .badge.age40{background:#fce7f3;color:#9d174d}
+  .kv{font-size:13px;color:#374151;margin:3px 0}
+  .reason{font-size:13px;color:#4b5563;margin-top:8px}
+  .fb{font-size:12px;color:#6b7280;margin-top:6px;border-top:1px dashed #e5e7eb;padding-top:6px}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08);font-size:14px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #f0f1f3;vertical-align:top}
+  th{background:#f9fafb}
+  .status-ok{color:#166534;font-weight:700}.status-bad{color:#b45309;font-weight:700}
+  #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;flex-direction:column;padding:16px}
+  #lightbox img{max-width:96vw;max-height:84vh;border-radius:8px}
+  #lightbox .cap{color:#fff;margin-top:10px;font-size:14px;text-align:center}
+  .empty,.loading{color:#6b7280;padding:24px;text-align:center}
+  footer{text-align:center;color:#9ca3af;font-size:12px;padding:24px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card img,.noimg{height:130px}header h1{font-size:19px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>跨境电商爆款挖掘 · 每日推荐</h1>
+  <div class="meta" id="meta">正在加载最新数据…</div>
+  <div class="summary" id="summary" style="display:none"></div>
+</header>
+<main id="app"><div class="loading">加载中…</div></main>
+<footer>数据每天自动同步更新 · 收藏量/加购量/销量等不可得字段不做估算</footer>
+<div id="lightbox" onclick="this.style.display='none'"><img id="lb-img" alt=""><div class="cap" id="lb-cap"></div></div>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arr=v=>Array.isArray(v)?v:[];
+const term=(en,zh)=>en?esc(en)+(zh?'（'+esc(zh)+'）':''):(zh?esc(zh):'');
+function imgUrl(it){const im=it&&it.image;if(!im)return'';if(typeof im==='string')return im;return im.imageUrl||im.url||'';}
+function imgBlock(it,title){const u=imgUrl(it);if(!u)return '<div class="noimg">暂无图片样例</div>';
+  return '<img loading="lazy" src="'+esc(u)+'" alt="'+esc(title)+'" onclick="zoom(this)" onerror="this.outerHTML=\'<div class=noimg>图片加载失败</div>\'">';}
+function zoom(el){document.getElementById('lb-img').src=el.src;document.getElementById('lb-cap').textContent=el.alt||'';document.getElementById('lightbox').style.display='flex';}
+function badges(it,score,price){let h='<div class="badges">';
+  if(score!=null&&score!=='')h+='<span class="badge score">评分 '+esc(score)+'</span>';
+  if(price)h+='<span class="badge price">'+esc(price)+'</span>';
+  if(it.gender)h+='<span class="badge">'+esc(it.gender)+'</span>';
+  if(arr(it.ageSegment).includes('40+'))h+='<span class="badge age40">40+</span>';
+  return h+'</div>';}
+function kv(label,val){return val?'<div class="kv"><b>'+label+'：</b>'+val+'</div>':'';}
+function styleCard(it){const t=term(it.keyword,it.keywordZh);
+  return '<article class="card">'+imgBlock(it,t)+'<div class="body"><div class="title">'+(it.rank?'#'+esc(it.rank)+' ':'')+t+'</div>'
+  +badges(it,it.compositeScore,it.suggestedPrice)
+  +kv('品类',esc(it.categoryZh||''))
+  +kv('廓形',term(it.silhouette,it.silhouetteZh))
+  +kv('面料',term(it.fabric,it.fabricZh))
+  +kv('年龄段',esc(arr(it.ageSegment).join(' / ')))
+  +kv('价格带',esc(it.priceBand||''))
+  +(it.reason?'<div class="reason">'+esc(it.reason)+'</div>':'')
+  +(it.facebookSignal?'<div class="fb">'+esc(it.facebookSignal)+'</div>':'')
+  +'</div></article>';}
+function seasonalCard(it){const t=term(it.keyword,it.keywordZh);
+  return '<article class="card">'+imgBlock(it,t)+'<div class="body"><div class="title">'+t+'</div>'
+  +badges(it,it.score,'')
+  +kv('季节窗口',esc(it.seasonWindow||''))
+  +kv('廓形',term(it.silhouette,it.silhouetteZh))
+  +kv('面料',term(it.fabric,it.fabricZh))
+  +(it.note?'<div class="reason">'+esc(it.note)+'</div>':'')
+  +(it.facebookSignal?'<div class="fb">'+esc(it.facebookSignal)+'</div>':'')
+  +'</div></article>';}
+function printCard(it){const t=term(it.name,it.nameZh);
+  return '<article class="card">'+imgBlock(it,t)+'<div class="body"><div class="title">'+(it.rank?'#'+esc(it.rank)+' ':'')+t+'</div>'
+  +badges(it,it.trendScore,'')
+  +kv('趋势',esc(it.trendLabel||''))
+  +kv('适用品类',esc(arr(it.applicableCategories).join('、')))
+  +kv('年龄段',esc(arr(it.ageSegment).join(' / ')))
+  +(it.reason?'<div class="reason">'+esc(it.reason)+'</div>':'')
+  +(it.riskNote?'<div class="reason">⚠ '+esc(it.riskNote)+'</div>':'')
+  +(it.facebookSignal?'<div class="fb">'+esc(it.facebookSignal)+'</div>':'')
+  +'</div></article>';}
+function competitorCard(it){const t=term(it.keyword,it.keywordZh);
+  return '<article class="card">'+imgBlock(it,t)+'<div class="body"><div class="title">'+t+'</div>'
+  +badges(it,'',it.medianPrice||it.priceBand)
+  +kv('竞品',esc(it.name||''))
+  +kv('价格带',esc(it.priceBand||''))
+  +kv('廓形',term(it.silhouette,it.silhouetteZh))
+  +kv('面料',term(it.fabric,it.fabricZh))
+  +(it.note?'<div class="reason">'+esc(it.note)+'</div>':'')
+  +'</div></article>';}
+function section(title,items,fn){if(!items.length)return '';
+  return '<section><h2>'+esc(title)+'</h2><div class="grid">'+items.map(fn).join('')+'</div></section>';}
+function fmtTime(s){if(!s)return'';const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString('zh-CN',{timeZone:'Asia/Hong_Kong',hour12:false});}
+async function load(){
+  const app=document.getElementById('app');
+  try{
+    const res=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const data=await res.json();
+    const reports=arr(data.reports).slice().sort((a,b)=>String(b.report?.date||'').localeCompare(String(a.report?.date||'')));
+    const r=reports[0];
+    if(!r){app.innerHTML='<div class="empty">暂无日报数据</div>';return;}
+    const rep=r.report||{};
+    document.getElementById('meta').textContent='日报日期：'+(rep.date||'—')+' · 市场：'+(rep.market||'US')+' · 数据更新时间：'+fmtTime(data.updatedAt||rep.generatedAt);
+    if(rep.summary){const s=document.getElementById('summary');s.textContent=rep.summary;s.style.display='block';}
+    const top3=a=>{const t=arr(a).filter(x=>x.isTop3);return (t.length?t:arr(a).slice(0,3));};
+    const pool=[...arr(r.candidates),...arr(r.rising),...arr(r.stable)];
+    const seen=new Set();const uniq=pool.filter(x=>{const k=x.keyword+'|'+x.gender;if(seen.has(k))return false;seen.add(k);return true;});
+    const is40=x=>arr(x.ageSegment).includes('40+');
+    const pick40=g=>uniq.filter(x=>is40(x)&&(x.gender===g||x.gender==='中性')).slice(0,3);
+    let html='';
+    html+=section('🔥 本周新起 Top3',top3(r.rising),styleCard);
+    html+=section('✅ 稳定可做 Top3',top3(r.stable),styleCard);
+    html+=section('🏆 Top10 候选池',arr(r.candidates),styleCard);
+    html+=section('👥 40+ 女装精选',pick40('女装'),styleCard);
+    html+=section('👥 40+ 男装精选',pick40('男装'),styleCard);
+    html+=section('🎨 印花图案趋势',arr(r.printTrends),printCard);
+    html+=section('🍂 季节品类',arr(r.seasonal),seasonalCard);
+    html+=section('💰 竞品价格样本',arr(r.competitors),competitorCard);
+    html+=section('👀 观察区',arr(r.watch),styleCard);
+    const ss=arr(r.sourceStatuses);
+    if(ss.length){
+      html+='<section><h2>📡 数据源状态</h2><table><tr><th>数据源</th><th>状态</th><th>条数</th><th>说明</th></tr>'
+      +ss.map(s=>'<tr><td>'+esc(s.sourceName||'')+'</td><td class="'+(String(s.status).toUpperCase()==='OK'?'status-ok':'status-bad')+'">'+esc(s.status||'')+'</td><td>'+esc(s.itemCount??'')+'</td><td>'+esc(s.detail||'')+'</td></tr>').join('')
+      +'</table></section>';
+    }
+    app.innerHTML=html||'<div class="empty">暂无可展示数据</div>';
+  }catch(e){
+    document.getElementById('meta').textContent='数据加载失败';
+    app.innerHTML='<div class="empty">数据加载失败（'+esc(e.message)+'），请稍后刷新重试。</div>';
+  }
+}
+load();
+setInterval(load,5*60*1000);
+</script>
+</body>
+</html>
