@@ -1,7 +1,4972 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:06:59.372Z",
+  "updatedAt": "2027-01-01T01:02:36.037Z",
   "reports": [
+    {
+      "report": {
+        "date": "2027-01-01",
+        "market": "US",
+        "category": "服装",
+        "summary": "本周新起由 fleece hoodie（抓绒连帽卫衣）男装款领跑（第三方镜像服装大类与男装类均第1），wide leg jeans（阔腿牛仔裤）镜像榜上升23名居第二；稳定可做由 faux fur coat（仿皮草大衣）领跑；plaid（格纹）、argyle（菱格纹）与 pinstripe（细条纹）印花最强，40+女装与40+男装均有覆盖，Facebook（脸书）讨论两轮各返回50条；收藏量、加购量、销量不可得。",
+        "generatedAt": "2027-01-01T01:02:29.420Z"
+      },
+      "dates": [
+        "2027-01-01",
+        "2026-12-31",
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27"
+      ],
+      "rising": [
+        {
+          "id": 382,
+          "section": "rising",
+          "rank": 1,
+          "keyword": "fleece hoodie",
+          "keywordZh": "抓绒连帽卫衣",
+          "categoryZh": "男装连帽卫衣",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）帖74点赞/2评论，休闲叠穿可作旁证。",
+          "compositeScore": 86,
+          "scores": {
+            "rising": 92,
+            "consensus": 85,
+            "persistence": 82,
+            "season": 92,
+            "competition": 62
+          },
+          "reason": "fleece hoodie（抓绒连帽卫衣）男装款在 ParseShelf（第三方镜像站）服装大类与男装类均居第1（2026-12-30由第2升至第1），为男装最强信号。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$17-$45",
+          "competitionLevel": "极高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-31",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "imageUrl": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "sourceUrl": "https://societyofwolves.com.au/products/hooded-fleece-grey",
+            "alt": "抓绒连帽卫衣图片样例"
+          }
+        },
+        {
+          "id": 383,
+          "section": "rising",
+          "rank": 2,
+          "keyword": "wide leg jeans",
+          "keywordZh": "阔腿牛仔裤",
+          "categoryZh": "女装牛仔裤",
+          "gender": "女装",
+          "silhouette": "wide leg",
+          "silhouetteZh": "阔腿廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论，另有同类帖14000点赞。",
+          "compositeScore": 85.5,
+          "scores": {
+            "rising": 90,
+            "consensus": 89,
+            "persistence": 85,
+            "season": 84,
+            "competition": 68
+          },
+          "reason": "wide leg jeans（阔腿牛仔裤）在镜像榜由第56升至第33（+23，$49.99），Facebook（脸书）40+女装讨论帖2800点赞/570评论，另有14000点赞帖。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$55",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "imageUrl": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "sourceUrl": "https://www.limeroad.com/jeans-denim-classics-wide-leg-edit-by-sukhda-st6b06a291d42aed9694695b16.amp",
+            "alt": "阔腿牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 384,
+          "section": "rising",
+          "rank": 3,
+          "keyword": "fleece lined tights",
+          "keywordZh": "加绒连裤袜",
+          "categoryZh": "女装连裤袜",
+          "gender": "女装",
+          "silhouette": "skinny fit",
+          "silhouetteZh": "紧身廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论，保暖需求可作旁证。",
+          "compositeScore": 84,
+          "scores": {
+            "rising": 95,
+            "consensus": 88,
+            "persistence": 85,
+            "season": 95,
+            "competition": 70
+          },
+          "reason": "fleece lined tights（加绒连裤袜）昨日镜像榜两条链接7天上升137与230名，寒潮保暖需求仍在，Pinterest（拼趣）kitten heels with tights（小猫跟配连裤袜）搜索+50%旁证。",
+          "suggestedPrice": "$19.99",
+          "priceBand": "$8-$25",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "imageUrl": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "sourceUrl": "https://www.coldwaterstorage.co.uk/?c=169974228",
+            "alt": "加绒连裤袜图片样例"
+          }
+        },
+        {
+          "id": 385,
+          "section": "rising",
+          "rank": 4,
+          "keyword": "argyle sweater",
+          "keywordZh": "菱格纹毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 argyle sweater vest（菱格纹毛衣背心）帖49点赞/13评论。",
+          "compositeScore": 83.5,
+          "scores": {
+            "rising": 88,
+            "consensus": 90,
+            "persistence": 84,
+            "season": 90,
+            "competition": 78
+          },
+          "reason": "argyle sweater（菱格纹毛衣）竞品含菱格纹开衫$89.90-$95，Facebook（脸书）40+男装 argyle sweater vest（菱格纹毛衣背心）帖49点赞/13评论。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$35-$55",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "imageUrl": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "sourceUrl": "https://samuel-holland.com/de/products/harwin-mens-argyle-knit-sweater",
+            "alt": "菱格纹毛衣图片样例"
+          }
+        },
+        {
+          "id": 386,
+          "section": "rising",
+          "rank": 5,
+          "keyword": "sherpa lined shacket",
+          "keywordZh": "摇粒绒内衬衬衫外套",
+          "categoryZh": "男装衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "sherpa fleece",
+          "fabricZh": "摇粒绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）叠穿 cardigan（开衫）帖1200点赞/290评论可作旁证。",
+          "compositeScore": 82.5,
+          "scores": {
+            "rising": 84,
+            "consensus": 86,
+            "persistence": 82,
+            "season": 92,
+            "competition": 76
+          },
+          "reason": "sherpa lined shacket（摇粒绒内衬衬衫外套）与 plaid shirt jacket（格纹衬衫外套）竞品$79.99同现，Pinterest（拼趣）plaid workwear（格纹工装）点击+155%。",
+          "suggestedPrice": "$49.99",
+          "priceBand": "$39-$59",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "imageUrl": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "sourceUrl": "https://www.mensurbanwear.com/products/mens-flannel-sherpa-lined-plaid-shirt-jacket-orangeblack",
+            "alt": "摇粒绒内衬衬衫外套图片样例"
+          }
+        },
+        {
+          "id": 387,
+          "section": "rising",
+          "rank": 6,
+          "keyword": "plaid skirt",
+          "keywordZh": "格纹半裙",
+          "categoryZh": "女装半裙",
+          "gender": "女装",
+          "silhouette": "A-line",
+          "silhouetteZh": "A字廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+讨论 plaid（格纹）造型帖1200点赞/290评论可作旁证。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 86,
+            "consensus": 87,
+            "persistence": 80,
+            "season": 88,
+            "competition": 74
+          },
+          "reason": "plaid skirt（格纹半裙）受 plaid aesthetic（格纹美学）搜索+50%与40+格纹讨论带动，冬季半裙可打版。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$25-$45",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "imageUrl": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "sourceUrl": "https://polosale.ru/product/4000473402371",
+            "alt": "格纹半裙图片样例"
+          }
+        },
+        {
+          "id": 388,
+          "section": "rising",
+          "rank": 7,
+          "keyword": "fair isle vest",
+          "keywordZh": "费尔岛针织背心",
+          "categoryZh": "中性针织背心",
+          "gender": "中性",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论，针织面料讨论可作旁证。",
+          "compositeScore": 81.5,
+          "scores": {
+            "rising": 87,
+            "consensus": 84,
+            "persistence": 78,
+            "season": 90,
+            "competition": 80
+          },
+          "reason": "fair isle vest（费尔岛针织背心）Pinterest（拼趣）geometric fair isle vest（几何费尔岛针织背心）收藏+225%，Etsy（手工电商平台）费尔岛毛衣样本$60.49。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "imageUrl": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "sourceUrl": "https://www.etsy.com/se/r/similar/1445671118",
+            "alt": "费尔岛针织背心图片样例"
+          }
+        },
+        {
+          "id": 389,
+          "section": "rising",
+          "rank": 8,
+          "keyword": "zip up hoodie",
+          "keywordZh": "拉链连帽卫衣",
+          "categoryZh": "男装连帽卫衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲造型帖74点赞/2评论可作旁证。",
+          "compositeScore": 80,
+          "scores": {
+            "rising": 88,
+            "consensus": 80,
+            "persistence": 78,
+            "season": 90,
+            "competition": 66
+          },
+          "reason": "zip up hoodie（拉链连帽卫衣）镜像榜服装大类第51，Etsy（手工电商平台）男装拉链毛衣主流$45-$68。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$23-$45",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-31",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "imageUrl": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "sourceUrl": "https://zeratta.com/es-us/products/mens-fleece-zip-hoodie",
+            "alt": "拉链连帽卫衣图片样例"
+          }
+        }
+      ],
+      "stable": [
+        {
+          "id": 390,
+          "section": "stable",
+          "rank": 1,
+          "keyword": "faux fur coat",
+          "keywordZh": "仿皮草大衣",
+          "categoryZh": "女装大衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "faux fur",
+          "fabricZh": "仿皮草",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装冬季 fur coat（皮草大衣）造型帖1900点赞/22评论；40+男装 long overcoat（长款大衣）配 faux fur collar（仿皮草领）帖140点赞/84评论。",
+          "compositeScore": 84.5,
+          "scores": {
+            "rising": 82,
+            "consensus": 92,
+            "persistence": 90,
+            "season": 94,
+            "competition": 72
+          },
+          "reason": "faux fur coat（仿皮草大衣）Facebook（脸书）40+女装 fur coat（皮草大衣）帖1900点赞/22评论，冬季外搭持续。",
+          "suggestedPrice": "$89.99",
+          "priceBand": "$69-$134",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://stengelbklaw.com/?shop/items/O61634270711/",
+            "alt": "仿皮草大衣图片样例"
+          }
+        },
+        {
+          "id": 391,
+          "section": "stable",
+          "rank": 2,
+          "keyword": "flannel shirt",
+          "keywordZh": "法兰绒衬衫",
+          "categoryZh": "男装衬衫",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "flannel",
+          "fabricZh": "法兰绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）配 cardigan（开衫）造型两帖分别1200点赞/290评论与670点赞/200评论，直接命中格纹衬衫主题。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 76,
+            "consensus": 90,
+            "persistence": 92,
+            "season": 90,
+            "competition": 66
+          },
+          "reason": "flannel shirt（法兰绒衬衫）Facebook（脸书）40+男装 plaid shirt（格纹衬衫）叠穿帖1200点赞/290评论，Pinterest（拼趣）格纹信号+50%。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站",
+            "Pinterest（图片社交平台）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://printablepro.net/shirt-printing-in-rawalpindi-islamabad-custom-tshirt-printing-near-me/",
+            "alt": "法兰绒衬衫图片样例"
+          }
+        },
+        {
+          "id": 392,
+          "section": "stable",
+          "rank": 3,
+          "keyword": "quarter zip sweater",
+          "keywordZh": "四分之一拉链毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）配 loose trousers（宽松长裤）造型帖490点赞/34评论，有领针织可作旁证。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 80,
+            "consensus": 90,
+            "persistence": 88,
+            "season": 88,
+            "competition": 68
+          },
+          "reason": "quarter zip sweater（四分之一拉链毛衣）竞品男装$85，Etsy（手工电商平台）quarter zip jumper（四分之一拉链套头衫）$62.44。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$56",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Google Trends（谷歌趋势）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "imageUrl": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "sourceUrl": "https://gentlemanlondon.co.uk/products/mens-quarter-zip-sweater",
+            "alt": "男装展示四分之一拉链毛衣"
+          }
+        },
+        {
+          "id": 393,
+          "section": "stable",
+          "rank": 4,
+          "keyword": "cable knit sweater",
+          "keywordZh": "绞花针织毛衣",
+          "categoryZh": "女装毛衣",
+          "gender": "女装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 knit two-piece set（针织两件套）造型帖410点赞/15评论，针织面料讨论可作旁证。",
+          "compositeScore": 79.5,
+          "scores": {
+            "rising": 74,
+            "consensus": 84,
+            "persistence": 86,
+            "season": 90,
+            "competition": 76
+          },
+          "reason": "cable knit sweater（绞花针织毛衣）Etsy（手工电商平台）样本$95.84，竞品 cable-knit rugby sweater（绞花橄榄球毛衣）$98.50-$148。",
+          "suggestedPrice": "$42.99",
+          "priceBand": "$32-$52",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）",
+            "Etsy（手工电商平台）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://waydiaco.com/cdn/shop/products/ae1c94e5ad1445f5a94c4625865100fd-Max_720x.jpg?v=1668570020&width=800",
+            "imageUrl": "https://waydiaco.com/cdn/shop/products/ae1c94e5ad1445f5a94c4625865100fd-Max_720x.jpg?v=1668570020&width=800",
+            "sourceUrl": "https://waydiaco.com/products/cable-knit-openwork-round-neck-sweater",
+            "alt": "绞花针织毛衣图片样例"
+          }
+        },
+        {
+          "id": 394,
+          "section": "stable",
+          "rank": 5,
+          "keyword": "straight leg jeans",
+          "keywordZh": "直筒牛仔裤",
+          "categoryZh": "女装牛仔裤",
+          "gender": "女装",
+          "silhouette": "straight leg",
+          "silhouetteZh": "直筒廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 striped shirt（条纹衬衫）日常造型帖1400点赞/67评论、wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论，下装版型讨论活跃。",
+          "compositeScore": 78,
+          "scores": {
+            "rising": 70,
+            "consensus": 84,
+            "persistence": 88,
+            "season": 82,
+            "competition": 66
+          },
+          "reason": "straight leg jeans（直筒牛仔裤）Facebook（脸书）40+女装 striped top（条纹上衣）配 straight leg jeans（直筒牛仔裤）帖1400点赞/67评论；镜像男装 regular fit jeans（直筒牛仔裤）男装类第22。",
+          "suggestedPrice": "$42.99",
+          "priceBand": "$32-$52",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "竞品独立站",
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "imageUrl": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "sourceUrl": "https://slayd.in/product/1393242",
+            "alt": "直筒牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 395,
+          "section": "stable",
+          "rank": 6,
+          "keyword": "cargo pants",
+          "keywordZh": "工装裤",
+          "categoryZh": "男装工装裤",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "cotton twill",
+          "fabricZh": "棉斜纹",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）造型帖74点赞/2评论，另有 cargo jeans（工装牛仔裤）造型帖13点赞/4评论。",
+          "compositeScore": 77.5,
+          "scores": {
+            "rising": 80,
+            "consensus": 80,
+            "persistence": 82,
+            "season": 80,
+            "competition": 68
+          },
+          "reason": "cargo pants（工装裤）镜像榜服装大类第86，Facebook（脸书）40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）帖74点赞/2评论。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://assets.myntassets.com/assets/images/2026/JANUARY/29/j2hFPK0s_3645dcdc64af4cb4bf54c1065717027b.jpg",
+            "imageUrl": "https://assets.myntassets.com/assets/images/2026/JANUARY/29/j2hFPK0s_3645dcdc64af4cb4bf54c1065717027b.jpg",
+            "sourceUrl": "https://flipshope.com/myntra--stylecast-men-cargos-trousers--7--37461857",
+            "alt": "工装裤图片样例"
+          }
+        },
+        {
+          "id": 396,
+          "section": "stable",
+          "rank": 7,
+          "keyword": "crewneck sweatshirt",
+          "keywordZh": "圆领卫衣",
+          "categoryZh": "中性卫衣",
+          "gender": "中性",
+          "silhouette": "drop shoulder",
+          "silhouetteZh": "落肩廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 comfort（舒适）主题穿搭帖2800点赞/570评论，舒适上装需求可作旁证。",
+          "compositeScore": 76.5,
+          "scores": {
+            "rising": 72,
+            "consensus": 84,
+            "persistence": 88,
+            "season": 86,
+            "competition": 58
+          },
+          "reason": "crewneck sweatshirt（圆领卫衣）镜像样本第85（$13.99），mock neck sweatshirt（小高领卫衣）运动类由第50升至第31。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$25-$45",
+          "competitionLevel": "极高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://ca.reigningchamp.com/cdn/shop/files/FA24_RC-3997_HCARBON_SWEATER_off_1_135b8a07-37b2-4329-9cc4-e0235fa66647.jpg?v=1725914651&width=540",
+            "imageUrl": "https://ca.reigningchamp.com/cdn/shop/files/FA24_RC-3997_HCARBON_SWEATER_off_1_135b8a07-37b2-4329-9cc4-e0235fa66647.jpg?v=1725914651&width=540",
+            "sourceUrl": "https://ca.reigningchamp.com/collections/mens-hoodies-sweatshirts?page=3",
+            "alt": "圆领卫衣图片样例"
+          }
+        },
+        {
+          "id": 397,
+          "section": "stable",
+          "rank": 8,
+          "keyword": "corduroy overshirt",
+          "keywordZh": "灯芯绒衬衫外套",
+          "categoryZh": "男装衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "corduroy",
+          "fabricZh": "灯芯绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 plaid shirt（格纹衬衫）叠穿 cardigan（开衫）帖1200点赞/290评论，质感叠穿可作旁证。",
+          "compositeScore": 76,
+          "scores": {
+            "rising": 70,
+            "consensus": 82,
+            "persistence": 84,
+            "season": 88,
+            "competition": 78
+          },
+          "reason": "corduroy overshirt（灯芯绒衬衫外套）竞品 corduroy shirt（灯芯绒衬衫）$118、barn jacket（谷仓夹克）含 corduroy collar（灯芯绒领）$119.99。",
+          "suggestedPrice": "$54.99",
+          "priceBand": "$42-$68",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "竞品独立站",
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "imageUrl": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "sourceUrl": "https://bassiprezzi.it/go/345770/",
+            "alt": "灯芯绒衬衫外套图片样例"
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "id": 398,
+          "section": "candidate",
+          "rank": 1,
+          "keyword": "fleece hoodie",
+          "keywordZh": "抓绒连帽卫衣",
+          "categoryZh": "男装连帽卫衣",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）帖74点赞/2评论，休闲叠穿可作旁证。",
+          "compositeScore": 86,
+          "scores": {
+            "rising": 92,
+            "consensus": 85,
+            "persistence": 82,
+            "season": 92,
+            "competition": 62
+          },
+          "reason": "fleece hoodie（抓绒连帽卫衣）男装款在 ParseShelf（第三方镜像站）服装大类与男装类均居第1（2026-12-30由第2升至第1），为男装最强信号。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$17-$45",
+          "competitionLevel": "极高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-31",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "imageUrl": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "sourceUrl": "https://societyofwolves.com.au/products/hooded-fleece-grey",
+            "alt": "抓绒连帽卫衣图片样例"
+          }
+        },
+        {
+          "id": 399,
+          "section": "candidate",
+          "rank": 2,
+          "keyword": "wide leg jeans",
+          "keywordZh": "阔腿牛仔裤",
+          "categoryZh": "女装牛仔裤",
+          "gender": "女装",
+          "silhouette": "wide leg",
+          "silhouetteZh": "阔腿廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论，另有同类帖14000点赞。",
+          "compositeScore": 85.5,
+          "scores": {
+            "rising": 90,
+            "consensus": 89,
+            "persistence": 85,
+            "season": 84,
+            "competition": 68
+          },
+          "reason": "wide leg jeans（阔腿牛仔裤）在镜像榜由第56升至第33（+23，$49.99），Facebook（脸书）40+女装讨论帖2800点赞/570评论，另有14000点赞帖。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$55",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "imageUrl": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "sourceUrl": "https://www.limeroad.com/jeans-denim-classics-wide-leg-edit-by-sukhda-st6b06a291d42aed9694695b16.amp",
+            "alt": "阔腿牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 400,
+          "section": "candidate",
+          "rank": 3,
+          "keyword": "fleece lined tights",
+          "keywordZh": "加绒连裤袜",
+          "categoryZh": "女装连裤袜",
+          "gender": "女装",
+          "silhouette": "skinny fit",
+          "silhouetteZh": "紧身廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论，保暖需求可作旁证。",
+          "compositeScore": 84,
+          "scores": {
+            "rising": 95,
+            "consensus": 88,
+            "persistence": 85,
+            "season": 95,
+            "competition": 70
+          },
+          "reason": "fleece lined tights（加绒连裤袜）昨日镜像榜两条链接7天上升137与230名，寒潮保暖需求仍在，Pinterest（拼趣）kitten heels with tights（小猫跟配连裤袜）搜索+50%旁证。",
+          "suggestedPrice": "$19.99",
+          "priceBand": "$8-$25",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "imageUrl": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "sourceUrl": "https://www.coldwaterstorage.co.uk/?c=169974228",
+            "alt": "加绒连裤袜图片样例"
+          }
+        },
+        {
+          "id": 401,
+          "section": "candidate",
+          "rank": 4,
+          "keyword": "faux fur coat",
+          "keywordZh": "仿皮草大衣",
+          "categoryZh": "女装大衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "faux fur",
+          "fabricZh": "仿皮草",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装冬季 fur coat（皮草大衣）造型帖1900点赞/22评论；40+男装 long overcoat（长款大衣）配 faux fur collar（仿皮草领）帖140点赞/84评论。",
+          "compositeScore": 84.5,
+          "scores": {
+            "rising": 82,
+            "consensus": 92,
+            "persistence": 90,
+            "season": 94,
+            "competition": 72
+          },
+          "reason": "faux fur coat（仿皮草大衣）Facebook（脸书）40+女装 fur coat（皮草大衣）帖1900点赞/22评论，冬季外搭持续。",
+          "suggestedPrice": "$89.99",
+          "priceBand": "$69-$134",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://stengelbklaw.com/?shop/items/O61634270711/",
+            "alt": "仿皮草大衣图片样例"
+          }
+        },
+        {
+          "id": 402,
+          "section": "candidate",
+          "rank": 5,
+          "keyword": "argyle sweater",
+          "keywordZh": "菱格纹毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 argyle sweater vest（菱格纹毛衣背心）帖49点赞/13评论。",
+          "compositeScore": 83.5,
+          "scores": {
+            "rising": 88,
+            "consensus": 90,
+            "persistence": 84,
+            "season": 90,
+            "competition": 78
+          },
+          "reason": "argyle sweater（菱格纹毛衣）竞品含菱格纹开衫$89.90-$95，Facebook（脸书）40+男装 argyle sweater vest（菱格纹毛衣背心）帖49点赞/13评论。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$35-$55",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "imageUrl": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "sourceUrl": "https://samuel-holland.com/de/products/harwin-mens-argyle-knit-sweater",
+            "alt": "菱格纹毛衣图片样例"
+          }
+        },
+        {
+          "id": 403,
+          "section": "candidate",
+          "rank": 6,
+          "keyword": "sherpa lined shacket",
+          "keywordZh": "摇粒绒内衬衬衫外套",
+          "categoryZh": "男装衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "sherpa fleece",
+          "fabricZh": "摇粒绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）叠穿 cardigan（开衫）帖1200点赞/290评论可作旁证。",
+          "compositeScore": 82.5,
+          "scores": {
+            "rising": 84,
+            "consensus": 86,
+            "persistence": 82,
+            "season": 92,
+            "competition": 76
+          },
+          "reason": "sherpa lined shacket（摇粒绒内衬衬衫外套）与 plaid shirt jacket（格纹衬衫外套）竞品$79.99同现，Pinterest（拼趣）plaid workwear（格纹工装）点击+155%。",
+          "suggestedPrice": "$49.99",
+          "priceBand": "$39-$59",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "imageUrl": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "sourceUrl": "https://www.mensurbanwear.com/products/mens-flannel-sherpa-lined-plaid-shirt-jacket-orangeblack",
+            "alt": "摇粒绒内衬衬衫外套图片样例"
+          }
+        },
+        {
+          "id": 404,
+          "section": "candidate",
+          "rank": 7,
+          "keyword": "flannel shirt",
+          "keywordZh": "法兰绒衬衫",
+          "categoryZh": "男装衬衫",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "flannel",
+          "fabricZh": "法兰绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）配 cardigan（开衫）造型两帖分别1200点赞/290评论与670点赞/200评论，直接命中格纹衬衫主题。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 76,
+            "consensus": 90,
+            "persistence": 92,
+            "season": 90,
+            "competition": 66
+          },
+          "reason": "flannel shirt（法兰绒衬衫）Facebook（脸书）40+男装 plaid shirt（格纹衬衫）叠穿帖1200点赞/290评论，Pinterest（拼趣）格纹信号+50%。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站",
+            "Pinterest（图片社交平台）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://printablepro.net/shirt-printing-in-rawalpindi-islamabad-custom-tshirt-printing-near-me/",
+            "alt": "法兰绒衬衫图片样例"
+          }
+        },
+        {
+          "id": 405,
+          "section": "candidate",
+          "rank": 8,
+          "keyword": "plaid skirt",
+          "keywordZh": "格纹半裙",
+          "categoryZh": "女装半裙",
+          "gender": "女装",
+          "silhouette": "A-line",
+          "silhouetteZh": "A字廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+讨论 plaid（格纹）造型帖1200点赞/290评论可作旁证。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 86,
+            "consensus": 87,
+            "persistence": 80,
+            "season": 88,
+            "competition": 74
+          },
+          "reason": "plaid skirt（格纹半裙）受 plaid aesthetic（格纹美学）搜索+50%与40+格纹讨论带动，冬季半裙可打版。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$25-$45",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "imageUrl": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "sourceUrl": "https://polosale.ru/product/4000473402371",
+            "alt": "格纹半裙图片样例"
+          }
+        },
+        {
+          "id": 406,
+          "section": "candidate",
+          "rank": 9,
+          "keyword": "quarter zip sweater",
+          "keywordZh": "四分之一拉链毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）配 loose trousers（宽松长裤）造型帖490点赞/34评论，有领针织可作旁证。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 80,
+            "consensus": 90,
+            "persistence": 88,
+            "season": 88,
+            "competition": 68
+          },
+          "reason": "quarter zip sweater（四分之一拉链毛衣）竞品男装$85，Etsy（手工电商平台）quarter zip jumper（四分之一拉链套头衫）$62.44。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$56",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Google Trends（谷歌趋势）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 6,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "imageUrl": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "sourceUrl": "https://gentlemanlondon.co.uk/products/mens-quarter-zip-sweater",
+            "alt": "男装展示四分之一拉链毛衣"
+          }
+        },
+        {
+          "id": 407,
+          "section": "candidate",
+          "rank": 10,
+          "keyword": "fair isle vest",
+          "keywordZh": "费尔岛针织背心",
+          "categoryZh": "中性针织背心",
+          "gender": "中性",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论，针织面料讨论可作旁证。",
+          "compositeScore": 81.5,
+          "scores": {
+            "rising": 87,
+            "consensus": 84,
+            "persistence": 78,
+            "season": 90,
+            "competition": 80
+          },
+          "reason": "fair isle vest（费尔岛针织背心）Pinterest（拼趣）geometric fair isle vest（几何费尔岛针织背心）收藏+225%，Etsy（手工电商平台）费尔岛毛衣样本$60.49。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "imageUrl": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "sourceUrl": "https://www.etsy.com/se/r/similar/1445671118",
+            "alt": "费尔岛针织背心图片样例"
+          }
+        }
+      ],
+      "watch": [
+        {
+          "id": 408,
+          "section": "watch",
+          "rank": 1,
+          "keyword": "velvet midi dress",
+          "keywordZh": "丝绒中长裙",
+          "categoryZh": "女装连衣裙",
+          "gender": "女装",
+          "silhouette": "A-line",
+          "silhouetteZh": "A字廓形",
+          "fabric": "velvet",
+          "fabricZh": "丝绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装冬季造型帖1900点赞/22评论，跨年夜裙装需求临近尾声。",
+          "compositeScore": 63,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "velvet midi dress（丝绒中长裙）冬季趋势媒体 velvet（天鹅绒）为核心面料，节日场景仍在。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "季节窗口收窄：跨年夜后需求回落，只观察不进推荐。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://m.media-amazon.com/images/I/51D1Da280OL._AC_SL1000_.jpg",
+            "imageUrl": "https://m.media-amazon.com/images/I/51D1Da280OL._AC_SL1000_.jpg",
+            "sourceUrl": "https://www.desertcart.tn/brand/dza",
+            "alt": "丝绒中长裙图片样例"
+          }
+        },
+        {
+          "id": 409,
+          "section": "watch",
+          "rank": 2,
+          "keyword": "graphic print tee",
+          "keywordZh": "图案印花T恤",
+          "categoryZh": "男装T恤",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "cotton",
+          "fabricZh": "棉",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）帖74点赞/2评论；图案须避开品牌与卡通形象。",
+          "compositeScore": 58,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "graphic print tee（图案印花T恤）仅观察：图案须原创，禁用卡通与品牌IP（知识产权）图案。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "侵权风险：卡通/品牌IP（知识产权）图案只作风险提示，永不推荐开发。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://img2.junaroad.com/uiproducts/19580676/zoom_2-1680009655.jpg",
+            "imageUrl": "https://img2.junaroad.com/uiproducts/19580676/zoom_2-1680009655.jpg",
+            "sourceUrl": "https://www.limeroad.com/white-cottoncotton-blend-huetrap-p19580676",
+            "alt": "图案印花T恤图片样例"
+          }
+        },
+        {
+          "id": 410,
+          "section": "watch",
+          "rank": 3,
+          "keyword": "fleece vest",
+          "keywordZh": "抓绒背心",
+          "categoryZh": "男装背心",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装冬季叠穿帖1200点赞/290评论。",
+          "compositeScore": 60,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "fleece vest（抓绒背心）叠穿需求在，但信号弱于 fair isle vest（费尔岛针织背心）。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "信号不足：只观察，待多源共识再评估。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://assets.myntassets.com/f_webp,dpr_2.8,q_60,w_210,c_limit,fl_progressive/assets/images/2025/SEPTEMBER/20/SQ88xXiH_625a145aa82342ce946dc4c3e622eeb0.jpg",
+            "imageUrl": "https://assets.myntassets.com/f_webp,dpr_2.8,q_60,w_210,c_limit,fl_progressive/assets/images/2025/SEPTEMBER/20/SQ88xXiH_625a145aa82342ce946dc4c3e622eeb0.jpg",
+            "sourceUrl": "https://www.myntra.com/mens-jackets-at-80-off?p=2",
+            "alt": "抓绒背心图片样例"
+          }
+        },
+        {
+          "id": 411,
+          "section": "watch",
+          "rank": 4,
+          "keyword": "monogram print top",
+          "keywordZh": "品牌字母印花上衣",
+          "categoryZh": "女装上衣",
+          "gender": "女装",
+          "silhouette": "slim fit",
+          "silhouetteZh": "修身廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；仿大牌老花为侵权风险，只观察不推荐。",
+          "compositeScore": 40,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "monogram print top（品牌字母印花上衣）只作侵权风险提示。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "侵权风险：品牌字母组合印花永不推荐开发。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i.pinimg.com/736x/bf/3c/2e/bf3c2ef6c1c1ceeaf0ae05b230fa3d6b.jpg",
+            "imageUrl": "https://i.pinimg.com/736x/bf/3c/2e/bf3c2ef6c1c1ceeaf0ae05b230fa3d6b.jpg",
+            "sourceUrl": "http://semashow.com/monogram-giant-print-dress-louis-vuitton/",
+            "alt": "monogram print top（老花满印上衣）风险样例"
+          }
+        }
+      ],
+      "seasonal": [
+        {
+          "id": 108,
+          "keyword": "puffer jacket",
+          "keywordZh": "羽绒夹克",
+          "categoryZh": "男装羽绒夹克",
+          "gender": "男装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "nylon",
+          "fabricZh": "尼龙",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 long overcoat（长款大衣）冬季造型帖140点赞/84评论，保暖外套需求可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 82,
+          "note": "puffer jacket（羽绒夹克）冬季保暖核心品类，竞品女装长款样本价$100（Quince（昆斯）），男装价格未逐一核实。",
+          "image": {
+            "url": "https://hudsonandtate.com/cdn/shop/files/mens-padded-winter-puffer-jacket-gray-hudson-tate-11.jpg?width=800",
+            "imageUrl": "https://hudsonandtate.com/cdn/shop/files/mens-padded-winter-puffer-jacket-gray-hudson-tate-11.jpg?width=800",
+            "sourceUrl": "https://hudsonandtate.com/products/mens-padded-winter-puffer-jacket",
+            "alt": "男装展示 puffer jacket（羽绒夹克）"
+          }
+        },
+        {
+          "id": 109,
+          "keyword": "long wool coat",
+          "keywordZh": "长款羊毛大衣",
+          "categoryZh": "女装大衣",
+          "gender": "女装",
+          "silhouette": "long coat",
+          "silhouetteZh": "长款廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 long overcoat（长款大衣）配 faux fur collar（仿皮草领）帖140点赞/84评论；40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 81,
+          "note": "long wool coat（长款羊毛大衣）40+冬季主力外套，竞品样本价$175（Quince（昆斯）意大利羊毛大衣）。",
+          "image": {
+            "url": "https://lijing-shop.com/cdn/shop/files/1_3aca6d1b-506f-4c00-ad20-120aecd3da55_720x.jpg?v=1712803590&width=800",
+            "imageUrl": "https://lijing-shop.com/cdn/shop/files/1_3aca6d1b-506f-4c00-ad20-120aecd3da55_720x.jpg?v=1712803590&width=800",
+            "sourceUrl": "https://lijing-shop.com/products/wool-coat-women-wool-jacket-coat-dress-red-coat-winter-coat-flare-coat-buttoned-jacket-wool-overcoat-y2177",
+            "alt": "长款羊毛大衣图片样例"
+          }
+        },
+        {
+          "id": 110,
+          "keyword": "oversized sweatshirt",
+          "keywordZh": "宽松卫衣",
+          "categoryZh": "女装卫衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 comfort（舒适）主题穿搭帖2800点赞/570评论，宽松上装需求可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 80,
+          "note": "oversized sweatshirt（超宽松卫衣）女装款在第三方镜像总榜居第51且为本周新入榜（henley collar（亨利领）款$19.99）。",
+          "image": {
+            "url": "https://aflairboutique.com/cdn/shop/files/women-s-sweatshirt-oversized-crew-neck-dropped-shoulder-03.webp?v=1789153098&width=800",
+            "imageUrl": "https://aflairboutique.com/cdn/shop/files/women-s-sweatshirt-oversized-crew-neck-dropped-shoulder-03.webp?v=1789153098&width=800",
+            "sourceUrl": "https://aflairboutique.com/products/cozy-oversized-sweatshirt-for-women-with-crew-neck-long-sleeve-dropped-shoulder-relaxed-style",
+            "alt": "宽松卫衣图片样例"
+          }
+        },
+        {
+          "id": 111,
+          "keyword": "duffle coat",
+          "keywordZh": "牛角扣大衣",
+          "categoryZh": "男装大衣",
+          "gender": "男装",
+          "silhouette": "long coat",
+          "silhouetteZh": "长款廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装冬季长款外套造型帖140点赞/84评论可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 78,
+          "note": "duffle coat（牛角扣大衣）学院风冬季外套，价格样本未验证。",
+          "image": {
+            "url": "https://jackmurphy.ie/cdn/shop/files/080325D_Alex_Duffel_Camel_3080-2.jpg?v=1772724071&width=800",
+            "imageUrl": "https://jackmurphy.ie/cdn/shop/files/080325D_Alex_Duffel_Camel_3080-2.jpg?v=1772724071&width=800",
+            "sourceUrl": "https://jackmurphy.ie/products/alex-wool-duffle-coat-camel-m",
+            "alt": "牛角扣大衣图片样例"
+          }
+        },
+        {
+          "id": 112,
+          "keyword": "sweater dress",
+          "keywordZh": "毛衣连衣裙",
+          "categoryZh": "女装连衣裙",
+          "gender": "女装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论，针织连衣类可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 77,
+          "note": "sweater dress（毛衣连衣裙）冬季针织裙装，竞品针织裙样本价$50（Everlane（埃弗兰））。",
+          "image": {
+            "url": "https://ssl.images-ssl-mars.com/24730/2024/12/06/b/4/b40717dd025d5cfd.jpg?x-oss-process=image/quality,Q_90/auto-orient,1/resize,m_lfit,w_500,h_500",
+            "imageUrl": "https://ssl.images-ssl-mars.com/24730/2024/12/06/b/4/b40717dd025d5cfd.jpg?x-oss-process=image/quality,Q_90/auto-orient,1/resize,m_lfit,w_500,h_500",
+            "sourceUrl": "https://www.global-lover.com/Sweater-Dresses-c68/list-----1----r5.html",
+            "alt": "针织连衣裙图片样例"
+          }
+        },
+        {
+          "id": 113,
+          "keyword": "henley shirt",
+          "keywordZh": "亨利领上衣",
+          "categoryZh": "男装上衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "cotton",
+          "fabricZh": "棉",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）造型帖490点赞/34评论，有领上装可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 76,
+          "note": "henley shirt（亨利领上衣）为 Google（谷歌）年度搜索 How to style（如何搭配）第8名，镜像榜 henley collar（亨利领）卫衣居第51。",
+          "image": {
+            "url": "https://correctaura.com/cdn/shop/files/sq-73003694621049.jpg?v=1797319748&width=800",
+            "imageUrl": "https://correctaura.com/cdn/shop/files/sq-73003694621049.jpg?v=1797319748&width=800",
+            "sourceUrl": "https://correctaura.com/products/mens-henley-shirt-classic-long-sleeve-pullover-areleon",
+            "alt": "亨利领上衣图片样例"
+          }
+        },
+        {
+          "id": 114,
+          "keyword": "knit polo shirt",
+          "keywordZh": "针织马球衫",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 ribbed polo sweater（罗纹 polo 毛衣）配 loose trousers（宽松长裤）造型帖490点赞/34评论，直接命中。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 75,
+          "note": "knit polo shirt（针织 polo 衫）40+男装有领针织，脸书造型直接命中，价格样本未验证。",
+          "image": {
+            "url": "https://br-billowing-butterfly-bhck4te6.storage.c-10.eu-central-1.aws.neon.tech/uploads/ketan-polo-bieg--1-1783010997378-681756657.webp",
+            "imageUrl": "https://br-billowing-butterfly-bhck4te6.storage.c-10.eu-central-1.aws.neon.tech/uploads/ketan-polo-bieg--1-1783010997378-681756657.webp",
+            "sourceUrl": "https://www.9-eg.com/collections/men?category=polo-shirts",
+            "alt": "针织翻领衫图片样例"
+          }
+        },
+        {
+          "id": 115,
+          "keyword": "ribbed turtleneck sweater",
+          "keywordZh": "罗纹高领毛衣",
+          "categoryZh": "女装毛衣",
+          "gender": "女装",
+          "silhouette": "slim fit",
+          "silhouetteZh": "修身廓形",
+          "fabric": "ribbed knit",
+          "fabricZh": "罗纹针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装冬季造型与 knit（针织）面料讨论活跃，knit two-piece set（针织两件套）帖410点赞/15评论。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 74,
+          "note": "ribbed turtleneck sweater（罗纹高领毛衣）冬季叠穿内搭，镜像榜 ribbed knit top（罗纹针织上衣）女装款居第61（$9.99）。",
+          "image": {
+            "url": "https://img3.junaroad.com/uiproducts/17929416/zoom_0-1629372685.jpg",
+            "imageUrl": "https://img3.junaroad.com/uiproducts/17929416/zoom_0-1629372685.jpg",
+            "sourceUrl": "https://www.limeroad.com/do-it-like-khushi-by-ankita-st65d85519cc8b5e081e114ebd",
+            "alt": "罗纹高领毛衣图片样例"
+          }
+        }
+      ],
+      "competitors": [
+        {
+          "id": 89,
+          "name": "Pendleton（彭德尔顿）",
+          "keyword": "corduroy overshirt",
+          "keywordZh": "灯芯绒衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "corduroy",
+          "fabricZh": "灯芯绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装质感叠穿帖1200点赞/290评论。",
+          "priceBand": "$126.00",
+          "medianPrice": "$126.00",
+          "discount": null,
+          "note": "竞品 corduroy shirt（灯芯绒衬衫）$118。",
+          "sourceUrl": "https://www.pendleton-usa.com/",
+          "image": {
+            "url": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "imageUrl": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "sourceUrl": "https://bassiprezzi.it/go/345770/",
+            "alt": "灯芯绒衬衫外套图片样例"
+          }
+        },
+        {
+          "id": 90,
+          "name": "Pendleton（彭德尔顿）",
+          "keyword": "flannel shirt",
+          "keywordZh": "法兰绒衬衫",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "flannel",
+          "fabricZh": "法兰绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）造型帖1200点赞/290评论。",
+          "priceBand": "$88.50",
+          "medianPrice": "$88.50",
+          "discount": null,
+          "note": "竞品 plaid shirt jacket（格纹衬衫外套）$79.99。",
+          "sourceUrl": "https://www.pendleton-usa.com/",
+          "image": {
+            "url": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://printablepro.net/shirt-printing-in-rawalpindi-islamabad-custom-tshirt-printing-near-me/",
+            "alt": "法兰绒衬衫图片样例"
+          }
+        },
+        {
+          "id": 91,
+          "name": "Quince（昆斯）",
+          "keyword": "faux fur coat",
+          "keywordZh": "仿皮草大衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "faux fur",
+          "fabricZh": "仿皮草",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论。",
+          "priceBand": "$100-$134",
+          "medianPrice": "$134",
+          "discount": null,
+          "note": "Quince（昆斯）faux fur long coat（仿皮草长大衣）样本价$134，hooded faux fur jacket（连帽仿皮草夹克）$100，搜索样本价。",
+          "sourceUrl": "https://www.quince.com/",
+          "image": {
+            "url": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://stengelbklaw.com/?shop/items/O61634270711/",
+            "alt": "仿皮草大衣图片样例"
+          }
+        },
+        {
+          "id": 92,
+          "name": "Everlane（埃弗兰）",
+          "keyword": "straight leg jeans",
+          "keywordZh": "直筒牛仔裤",
+          "gender": "女装",
+          "silhouette": "straight leg",
+          "silhouetteZh": "直筒廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装下装版型讨论活跃，wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论。",
+          "priceBand": "$88",
+          "medianPrice": "$88",
+          "discount": null,
+          "note": "Everlane（埃弗兰）straight leg jeans（直筒牛仔裤）样本价$88，搜索样本价。",
+          "sourceUrl": "https://www.everlane.com/",
+          "image": {
+            "url": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "imageUrl": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "sourceUrl": "https://slayd.in/product/1393242",
+            "alt": "直筒牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 93,
+          "name": "Target（塔吉特）",
+          "keyword": "zip up hoodie",
+          "keywordZh": "拉链连帽卫衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲造型帖74点赞/2评论。",
+          "priceBand": "$25-$40",
+          "medianPrice": "$32.50",
+          "discount": null,
+          "note": "Target（塔吉特）men's fleece full zip hoodie（男式抓绒全拉链连帽卫衣）样本价$25-$40（多款），搜索样本价。",
+          "sourceUrl": "https://www.target.com/",
+          "image": {
+            "url": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "imageUrl": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "sourceUrl": "https://zeratta.com/es-us/products/mens-fleece-zip-hoodie",
+            "alt": "拉链连帽卫衣图片样例"
+          }
+        },
+        {
+          "id": 94,
+          "name": "Etsy（手工电商平台）卖家样本",
+          "keyword": "fair isle vest",
+          "keywordZh": "费尔岛针织背心",
+          "gender": "中性",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论。",
+          "priceBand": "$39.06",
+          "medianPrice": "$39.06",
+          "discount": null,
+          "note": "Etsy（手工电商平台）men's fair isle cardigan（男士费尔岛图案开衫）样本价$39.06（原价$78.11），market（市场聚合）页样本，非官方销量榜。",
+          "sourceUrl": "https://www.etsy.com/market/cardigan_sweater",
+          "image": {
+            "url": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "imageUrl": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "sourceUrl": "https://www.etsy.com/se/r/similar/1445671118",
+            "alt": "费尔岛针织背心图片样例"
+          }
+        },
+        {
+          "id": 95,
+          "name": "Etsy（手工电商平台）卖家样本",
+          "keyword": "quarter zip sweater",
+          "keywordZh": "四分之一拉链毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）帖490点赞/34评论。",
+          "priceBand": "$32.99",
+          "medianPrice": "$32.99",
+          "discount": null,
+          "note": "竞品男装 quarter-zip sweater（四分之一拉链毛衣）$85，Etsy（手工电商平台）样本$62.44。",
+          "sourceUrl": "https://www.etsy.com/market/custom_quarter_zip",
+          "image": {
+            "url": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "imageUrl": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "sourceUrl": "https://gentlemanlondon.co.uk/products/mens-quarter-zip-sweater",
+            "alt": "男装展示四分之一拉链毛衣"
+          }
+        },
+        {
+          "id": 96,
+          "name": "第三方镜像样本",
+          "keyword": "fleece hoodie",
+          "keywordZh": "抓绒连帽卫衣",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲叠穿帖74点赞/2评论。",
+          "priceBand": "$17.21",
+          "medianPrice": "$17.21",
+          "discount": null,
+          "note": "镜像榜男装 fleece hoodie（抓绒连帽卫衣）第1，价格不可得。",
+          "sourceUrl": "https://www.webotee.com/amazon-best-sellers/us/clothing-shoes-jewelry/",
+          "image": {
+            "url": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "imageUrl": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "sourceUrl": "https://societyofwolves.com.au/products/hooded-fleece-grey",
+            "alt": "抓绒连帽卫衣图片样例"
+          }
+        }
+      ],
+      "printTrends": [
+        {
+          "id": 92,
+          "rank": 1,
+          "name": "plaid",
+          "nameZh": "格纹",
+          "gender": "中性",
+          "trendScore": 90,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "衬衫",
+            "半裙",
+            "外套",
+            "裤装"
+          ],
+          "reason": "plaid（格纹）Pinterest（图片社交平台）plaid aesthetic（格纹美学）搜索+50%、plaid workwear（格纹工装）外链点击+155%、bomber jacket plaid（格纹飞行员夹克）收藏+170%，当日最强印花。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）",
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）配 cardigan（开衫）造型帖1200点赞/290评论，另有同类造型帖670点赞/200评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://mensarray.com/wp-content/uploads/2026/10/flannel-vs-plaid-v4.jpg",
+            "imageUrl": "https://mensarray.com/wp-content/uploads/2026/10/flannel-vs-plaid-v4.jpg",
+            "sourceUrl": "https://mensarray.com/flannel-vs-plaid/",
+            "alt": "格纹图片样例"
+          }
+        },
+        {
+          "id": 93,
+          "rank": 2,
+          "name": "argyle",
+          "nameZh": "菱格纹",
+          "gender": "男装",
+          "trendScore": 88,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "毛衣",
+            "针织衫",
+            "开衫"
+          ],
+          "reason": "argyle（菱格纹）冬季趋势媒体称 argyle knit（菱格纹针织）强势回归，40+女装 argyle sweater vest（菱格纹针织背心）造型直接命中。",
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 argyle sweater vest（菱格纹针织背心）配 pinstripe wide leg pants（细条纹阔腿裤）帖960点赞/23评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "imageUrl": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "sourceUrl": "https://samuel-holland.com/de/products/harwin-mens-argyle-knit-sweater",
+            "alt": "菱格纹图片样例"
+          }
+        },
+        {
+          "id": 94,
+          "rank": 3,
+          "name": "pinstripe",
+          "nameZh": "细条纹",
+          "gender": "中性",
+          "trendScore": 86,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "西装外套",
+            "长裤",
+            "连衣裙"
+          ],
+          "reason": "pinstripe（细条纹）男女装脸书双命中：40+女装 pinstripe（细条纹）造型与40+男装 pinstripe shirt（细条纹衬衫）配同款长裤均为高热帖。",
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 pinstripe（细条纹）日常造型帖8300点赞/140评论；40+男装 pinstripe shirt（细条纹衬衫）配 pinstripe pants（细条纹长裤）帖7400点赞/640评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://saltattire.com/cdn/shop/files/1-3BLA-00-0011-1_b7cf2c09-f80d-4bbd-9404-9e14a7548657.jpg?v=1746071194&width=535",
+            "imageUrl": "https://saltattire.com/cdn/shop/files/1-3BLA-00-0011-1_b7cf2c09-f80d-4bbd-9404-9e14a7548657.jpg?v=1746071194&width=535",
+            "sourceUrl": "https://saltattire.com/collections/blazers-coords",
+            "alt": "细条纹图片样例"
+          }
+        },
+        {
+          "id": 95,
+          "rank": 4,
+          "name": "striped",
+          "nameZh": "条纹",
+          "gender": "女装",
+          "trendScore": 85,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "毛衣",
+            "上衣",
+            "连衣裙"
+          ],
+          "reason": "striped（条纹）Pinterest（图片社交平台）striped rugby shirt outfit（条纹橄榄球衫穿搭）搜索+185%，脸书男女装条纹上装均有命中。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 striped shirt（条纹衬衫）造型帖1400点赞/67评论；40+男装 striped polo sweater（条纹 polo 毛衣）帖490点赞/34评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://img.staticdj.com/57f851bf2ea3c5b9c31e5c82f51b17b0_540x.jpeg",
+            "imageUrl": "https://img.staticdj.com/57f851bf2ea3c5b9c31e5c82f51b17b0_540x.jpeg",
+            "sourceUrl": "https://www.up83.com/products/women-striped-cardigan-shirt",
+            "alt": "条纹图片样例"
+          }
+        },
+        {
+          "id": 96,
+          "rank": 5,
+          "name": "fair isle pattern",
+          "nameZh": "费尔岛提花图案",
+          "gender": "中性",
+          "trendScore": 82,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "毛衣",
+            "针织背心",
+            "开衫"
+          ],
+          "reason": "fair isle pattern（费尔岛提花图案）Pinterest（图片社交平台）geometric fair isle vest（几何费尔岛针织背心）收藏+225%，Etsy（手工电商平台）男装样本价$39.06。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Etsy（手工电商平台）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论，针织图案可作旁证。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://dbsguy.com/wp-content/uploads/2026/11/blog134-item-27.webp",
+            "imageUrl": "https://dbsguy.com/wp-content/uploads/2026/11/blog134-item-27.webp",
+            "sourceUrl": "https://dbsguy.com/you-cant-ignore-the-cooler-weather-anymore-here-are-29-warm-pieces-to-add-to-your-wardrobe/",
+            "alt": "费尔岛提花图案图片样例"
+          }
+        },
+        {
+          "id": 97,
+          "rank": 6,
+          "name": "leopard print",
+          "nameZh": "豹纹",
+          "gender": "女装",
+          "trendScore": 81,
+          "trendLabel": "稳定",
+          "applicableCategories": [
+            "大衣",
+            "外套",
+            "半裙"
+          ],
+          "reason": "leopard print（豹纹）冬季趋势媒体点名 animal print（动物纹）仿皮草外套，适合做 faux fur coat（仿皮草大衣）与半裙的图案变体。",
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论，动物纹外套可作相邻主题。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://i.ebayimg.com/thumbs/images/g/N1gAAOSwIIphi3uS/s-l640.jpg",
+            "imageUrl": "https://i.ebayimg.com/thumbs/images/g/N1gAAOSwIIphi3uS/s-l640.jpg",
+            "sourceUrl": "https://petrionhotel.com/Sequin-Faux-Fur-Coat-Festival-Long-Jacket-With-Hood-Unisex-5426687.html",
+            "alt": "豹纹图片样例"
+          }
+        },
+        {
+          "id": 98,
+          "rank": 7,
+          "name": "mixed print",
+          "nameZh": "混搭印花",
+          "gender": "女装",
+          "trendScore": 79,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "套装",
+            "连衣裙",
+            "上衣"
+          ],
+          "reason": "mixed print（混搭印花）40+女装 argyle（菱格纹）配 pinstripe（细条纹）的混搭造型直接命中，适合针织背心与阔腿裤组合开发。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 mixed prints（混搭印花）造型帖960点赞/23评论，直接命中。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0649/2769/files/howtomixprints2_large.jpg?3602405330325473032",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0649/2769/files/howtomixprints2_large.jpg?3602405330325473032",
+            "sourceUrl": "https://dressedinjoy.com/blogs/news/19300867-get-dressedinjoy-how-to-mix-prints-like-a-pro",
+            "alt": "混搭印花图片样例"
+          }
+        },
+        {
+          "id": 99,
+          "rank": 8,
+          "name": "houndstooth",
+          "nameZh": "千鸟格",
+          "gender": "中性",
+          "trendScore": 76,
+          "trendLabel": "稳定",
+          "applicableCategories": [
+            "大衣",
+            "外套",
+            "半裙"
+          ],
+          "reason": "houndstooth（千鸟格）经典格纹变体，适合 wool blend coat（羊毛混纺大衣）与半裙，40+接受度高但当日直接信号较弱。",
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+讨论中 plaid（格纹）与 pinstripe（细条纹）更热，千鸟格作稳妥补充。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://image.sivillage.com/upload/C00001/goods/org/152/200807000816152.jpg?RS=990&SP=1",
+            "imageUrl": "https://image.sivillage.com/upload/C00001/goods/org/152/200807000816152.jpg?RS=990&SP=1",
+            "sourceUrl": "https://www.sivillage.com/goods/initDetailGoods.siv",
+            "alt": "千鸟格图片样例"
+          }
+        }
+      ],
+      "sourceStatuses": [
+        {
+          "id": 96,
+          "sourceName": "Facebook（脸书）用户讨论",
+          "status": "OK",
+          "itemCount": 100,
+          "detail": "两轮讨论检索：40+女装与40+男装各返回50条；只保留聚合结论与真实点赞/评论数。女装 wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论、fur coat（皮草大衣）帖1900点赞/22评论；男装 plaid shirt（格纹衬衫）叠穿帖1200点赞/290评论、striped polo sweater（条纹 polo 毛衣）帖510点赞/34评论。"
+        },
+        {
+          "id": 97,
+          "sourceName": "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+          "status": "OK",
+          "itemCount": 15,
+          "detail": "ParseShelf（第三方镜像站）最新快照2026-12-31，覆盖服装大类与男装类榜单真实样本15条：男装 fleece hoodie（抓绒连帽卫衣）服装大类与男装类均第1，女装 wide leg jeans（阔腿牛仔裤）第56升至第33。Amazon（亚马逊）官方站拒绝 AI（人工智能）代理直抓，故用第三方镜像真实排名。"
+        },
+        {
+          "id": 98,
+          "sourceName": "Google Trends（谷歌趋势）",
+          "status": "OK",
+          "itemCount": 35,
+          "detail": "RSS（订阅源）直抓成功10条、Trending Now（实时趋势）首屏25行，当日榜单以体育与跨年新闻为主，服装词未上榜，如实注明；服装信号由其他源补充。"
+        },
+        {
+          "id": 99,
+          "sourceName": "Etsy（手工电商平台）",
+          "status": "OK",
+          "itemCount": 192,
+          "detail": "market（市场聚合）页直抓3页（女装毛衣、男装拉链毛衣、女装畅销聚合），每页首屏约64条、5,000+ items（5,000+在售商品），含真实价格样本；非官方销量榜，销量/收藏/加购不可得。"
+        },
+        {
+          "id": 100,
+          "sourceName": "Pinterest（图片社交平台）",
+          "status": "OK",
+          "itemCount": 8,
+          "detail": "Pinterest Predicts 2027（2027年度预测）官方数据：plaid aesthetic（格纹美学）搜索+50%、geometric fair isle vest（几何费尔岛针织背心）收藏+225%、striped rugby shirt outfit（条纹橄榄球衫穿搭）搜索+185%、mixed print outfit（混搭印花穿搭）点击+105%。"
+        },
+        {
+          "id": 101,
+          "sourceName": "竞品独立站",
+          "status": "OK",
+          "itemCount": 12,
+          "detail": "竞品样本含男装 quarter-zip sweater（四分之一拉链毛衣）$85、barn jacket（谷仓夹克）$119.99-$448、女装 wide-leg pants（阔腿裤）$45、40+女装 plaid knit jacket（格纹针织夹克）$199等；价格为近期快照，非当日实时价。"
+        },
+        {
+          "id": 102,
+          "sourceName": "搜索联想词",
+          "status": "DEGRADED",
+          "itemCount": 0,
+          "detail": "Bing（必应）联想词接口需订阅密钥、本环境无密钥且无联想词工具，实际核查后无法调用；已用女装/男装/印花/40+种子搜索短语替代并明确标注，不冒充联想词数据。此源已连续多日降级，需用户决定处理方式。"
+        }
+      ]
+    },
+    {
+      "report": {
+        "date": "2026-12-31",
+        "market": "US",
+        "category": "服装",
+        "summary": "本周新起由 fleece lined tights（加绒连裤袜）领跑（镜像榜7天上升137与230名），fleece hoodie（抓绒连帽卫衣）男装款居镜像总榜第1；稳定可做由 faux fur coat（仿皮草大衣）领跑；plaid（格纹）、argyle（菱格纹）与 pinstripe（细条纹）印花最强，40+女装与40+男装均有覆盖，Facebook（脸书）讨论两轮各返回50条；收藏量、加购量、销量不可得。",
+        "generatedAt": "2026-12-31T01:00:40.521Z"
+      },
+      "dates": [
+        "2027-01-01",
+        "2026-12-31",
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27"
+      ],
+      "rising": [
+        {
+          "id": 352,
+          "section": "rising",
+          "rank": 1,
+          "keyword": "fleece lined tights",
+          "keywordZh": "加绒连裤袜",
+          "categoryZh": "女装连裤袜",
+          "gender": "女装",
+          "silhouette": "skinny fit",
+          "silhouetteZh": "紧身廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装冬季 fur coat（皮草大衣）造型帖1900点赞/22评论、wide leg jeans（阔腿牛仔裤）舒适穿搭帖2800点赞/570评论，保暖与舒适下装需求可作旁证。",
+          "compositeScore": 87,
+          "scores": {
+            "rising": 95,
+            "consensus": 88,
+            "persistence": 85,
+            "season": 95,
+            "competition": 70
+          },
+          "reason": "fleece lined tights（加绒连裤袜）在第三方镜像服装总榜两条链接分别居第71（7天上升137名、$8.49）与第76（上升230名、$16.99），另有同类居第46（上升24名），寒潮保暖需求最猛。",
+          "suggestedPrice": "$19.99",
+          "priceBand": "$8-$25",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "imageUrl": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "sourceUrl": "https://www.coldwaterstorage.co.uk/?c=169974228",
+            "alt": "加绒连裤袜图片样例"
+          }
+        },
+        {
+          "id": 353,
+          "section": "rising",
+          "rank": 2,
+          "keyword": "fleece hoodie",
+          "keywordZh": "抓绒连帽卫衣",
+          "categoryZh": "男装连帽卫衣",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）休闲造型帖74点赞/2评论，男装休闲叠穿可作旁证。",
+          "compositeScore": 85,
+          "scores": {
+            "rising": 92,
+            "consensus": 85,
+            "persistence": 82,
+            "season": 92,
+            "competition": 62
+          },
+          "reason": "fleece hoodie（抓绒连帽卫衣）男装款在第三方镜像服装总榜居第1且为本周新入榜（$17.21），crewneck sweatshirt（圆领卫衣）男装款居第3，抓绒上装为男装最强信号。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$17-$45",
+          "competitionLevel": "极高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 1,
+          "firstSeenDate": "2026-12-31",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "imageUrl": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "sourceUrl": "https://societyofwolves.com.au/products/hooded-fleece-grey",
+            "alt": "抓绒连帽卫衣图片样例"
+          }
+        },
+        {
+          "id": 354,
+          "section": "rising",
+          "rank": 3,
+          "keyword": "argyle sweater",
+          "keywordZh": "菱格纹毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 mixed prints（混搭印花）造型中 argyle sweater vest（菱格纹针织背心）配 pinstripe（细条纹）阔腿裤，帖960点赞/23评论，直接命中。",
+          "compositeScore": 84,
+          "scores": {
+            "rising": 88,
+            "consensus": 90,
+            "persistence": 84,
+            "season": 90,
+            "competition": 78
+          },
+          "reason": "argyle sweater（菱格纹毛衣）获冬季趋势媒体与脸书双命中：趋势指南称 argyle（菱格纹）针织强势回归，40+女装 argyle sweater vest（菱格纹针织背心）配 pinstripe wide leg pants（细条纹阔腿裤）为当日讨论造型。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$35-$55",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "imageUrl": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "sourceUrl": "https://samuel-holland.com/de/products/harwin-mens-argyle-knit-sweater",
+            "alt": "菱格纹毛衣图片样例"
+          }
+        },
+        {
+          "id": 355,
+          "section": "rising",
+          "rank": 4,
+          "keyword": "wide leg jeans",
+          "keywordZh": "阔腿牛仔裤",
+          "categoryZh": "女装牛仔裤",
+          "gender": "女装",
+          "silhouette": "wide leg",
+          "silhouetteZh": "阔腿廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 wide leg jeans（阔腿牛仔裤）舒适与时髦兼得主题帖2800点赞/570评论，直接命中且评论热度高。",
+          "compositeScore": 83.5,
+          "scores": {
+            "rising": 90,
+            "consensus": 89,
+            "persistence": 85,
+            "season": 84,
+            "competition": 68
+          },
+          "reason": "wide leg jeans（阔腿牛仔裤）女装款在第三方镜像总榜居第40（上升25名、$49.99）与第94（上升130名、$32.99），wide leg pants（阔腿裤）居第60（上升122名），阔腿下装全面攀升。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$55",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "imageUrl": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "sourceUrl": "https://www.limeroad.com/jeans-denim-classics-wide-leg-edit-by-sukhda-st6b06a291d42aed9694695b16.amp",
+            "alt": "阔腿牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 356,
+          "section": "rising",
+          "rank": 5,
+          "keyword": "sherpa lined shacket",
+          "keywordZh": "摇粒绒内衬衬衫外套",
+          "categoryZh": "男装衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "sherpa fleece",
+          "fabricZh": "摇粒绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 plaid shirt（格纹衬衫）配 cardigan（开衫）与 pleated trousers（褶裥西裤）造型帖1200点赞/290评论，格纹叠穿可作旁证。",
+          "compositeScore": 83,
+          "scores": {
+            "rising": 84,
+            "consensus": 86,
+            "persistence": 82,
+            "season": 92,
+            "competition": 76
+          },
+          "reason": "sherpa lined shacket（摇粒绒内衬衬衫外套）延续保暖叠穿热度，plaid（格纹）与保暖内衬组合契合 Pinterest（图片社交平台）plaid workwear（格纹工装）外链点击+155%信号。",
+          "suggestedPrice": "$49.99",
+          "priceBand": "$39-$59",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "imageUrl": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "sourceUrl": "https://www.mensurbanwear.com/products/mens-flannel-sherpa-lined-plaid-shirt-jacket-orangeblack",
+            "alt": "摇粒绒内衬衬衫外套图片样例"
+          }
+        },
+        {
+          "id": 357,
+          "section": "rising",
+          "rank": 6,
+          "keyword": "plaid skirt",
+          "keywordZh": "格纹半裙",
+          "categoryZh": "女装半裙",
+          "gender": "女装",
+          "silhouette": "A-line",
+          "silhouetteZh": "A字廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 mixed prints（混搭印花）帖960点赞/23评论、40+男装 plaid shirt（格纹衬衫）造型帖1200点赞/290评论，格纹讨论热度可作旁证。",
+          "compositeScore": 82.5,
+          "scores": {
+            "rising": 86,
+            "consensus": 87,
+            "persistence": 80,
+            "season": 88,
+            "competition": 74
+          },
+          "reason": "plaid skirt（格纹半裙）获趋势媒体点名（plaid skirt（格纹半裙）配 tights（连裤袜）与 turtleneck（高领上衣）），Pinterest（图片社交平台）plaid aesthetic（格纹美学）搜索+50%。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$25-$45",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "imageUrl": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "sourceUrl": "https://polosale.ru/product/4000473402371",
+            "alt": "格纹半裙图片样例"
+          }
+        },
+        {
+          "id": 358,
+          "section": "rising",
+          "rank": 7,
+          "keyword": "fair isle vest",
+          "keywordZh": "费尔岛针织背心",
+          "categoryZh": "中性针织背心",
+          "gender": "中性",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）造型帖410点赞/15评论，针织叠穿可作旁证。",
+          "compositeScore": 81.5,
+          "scores": {
+            "rising": 87,
+            "consensus": 84,
+            "persistence": 78,
+            "season": 90,
+            "competition": 80
+          },
+          "reason": "fair isle vest（费尔岛针织背心）Pinterest（图片社交平台）geometric fair isle vest（几何费尔岛针织背心）收藏+225%，Etsy（手工电商平台）男装 fair isle cardigan（费尔岛图案开衫）样本价$39.06。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "imageUrl": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "sourceUrl": "https://www.etsy.com/se/r/similar/1445671118",
+            "alt": "费尔岛针织背心图片样例"
+          }
+        },
+        {
+          "id": 359,
+          "section": "rising",
+          "rank": 8,
+          "keyword": "zip up hoodie",
+          "keywordZh": "拉链连帽卫衣",
+          "categoryZh": "男装连帽卫衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲造型与 cargo pants（工装裤）搭配帖74点赞/2评论，休闲外搭需求可作旁证。",
+          "compositeScore": 80.5,
+          "scores": {
+            "rising": 88,
+            "consensus": 80,
+            "persistence": 78,
+            "season": 90,
+            "competition": 66
+          },
+          "reason": "zip up hoodie（拉链连帽卫衣）男装款在第三方镜像总榜居第49，7天上升55名（$23.38），与 fleece hoodie（抓绒连帽卫衣）居第1形成抓绒连帽双信号。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$23-$45",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 1,
+          "firstSeenDate": "2026-12-31",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "imageUrl": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "sourceUrl": "https://zeratta.com/es-us/products/mens-fleece-zip-hoodie",
+            "alt": "拉链连帽卫衣图片样例"
+          }
+        }
+      ],
+      "stable": [
+        {
+          "id": 360,
+          "section": "stable",
+          "rank": 1,
+          "keyword": "faux fur coat",
+          "keywordZh": "仿皮草大衣",
+          "categoryZh": "女装大衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "faux fur",
+          "fabricZh": "仿皮草",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装冬季 fur coat（皮草大衣）造型帖1900点赞/22评论；40+男装 long overcoat（长款大衣）配 faux fur collar（仿皮草领）帖140点赞/84评论。",
+          "compositeScore": 84.5,
+          "scores": {
+            "rising": 82,
+            "consensus": 92,
+            "persistence": 90,
+            "season": 94,
+            "competition": 72
+          },
+          "reason": "faux fur coat（仿皮草大衣）冬季趋势媒体多源点名（faux fur trim（仿皮草饰边）与 animal print（动物纹）外套），竞品样本 Quince（昆斯）长款$134，40+女装讨论直接命中。",
+          "suggestedPrice": "$89.99",
+          "priceBand": "$69-$134",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://stengelbklaw.com/?shop/items/O61634270711/",
+            "alt": "仿皮草大衣图片样例"
+          }
+        },
+        {
+          "id": 361,
+          "section": "stable",
+          "rank": 2,
+          "keyword": "flannel shirt",
+          "keywordZh": "法兰绒衬衫",
+          "categoryZh": "男装衬衫",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "flannel",
+          "fabricZh": "法兰绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）配 cardigan（开衫）造型两帖分别1200点赞/290评论与670点赞/200评论，直接命中格纹衬衫主题。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 76,
+            "consensus": 90,
+            "persistence": 92,
+            "season": 90,
+            "competition": 66
+          },
+          "reason": "flannel shirt（法兰绒衬衫）男装款在第三方镜像总榜居第14（$36.99），竞品 Pendleton（彭德尔顿）法兰绒衬衫$88.50（原价$118），plaid（格纹）信号持续。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站",
+            "Pinterest（图片社交平台）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://printablepro.net/shirt-printing-in-rawalpindi-islamabad-custom-tshirt-printing-near-me/",
+            "alt": "法兰绒衬衫图片样例"
+          }
+        },
+        {
+          "id": 362,
+          "section": "stable",
+          "rank": 3,
+          "keyword": "quarter zip sweater",
+          "keywordZh": "四分之一拉链毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）配 loose trousers（宽松长裤）造型帖490点赞/34评论，有领针织可作旁证。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": 80,
+            "consensus": 90,
+            "persistence": 88,
+            "season": 88,
+            "competition": 68
+          },
+          "reason": "quarter zip sweater（四分之一拉链毛衣）为 Google（谷歌）年度搜索 How to style（如何搭配）第3名，Etsy（手工电商平台）男装 fleece quarter-zip pullover（抓绒四分之一拉链套头衫）样本价$32.99。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$56",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Google Trends（谷歌趋势）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": true,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "imageUrl": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "sourceUrl": "https://gentlemanlondon.co.uk/products/mens-quarter-zip-sweater",
+            "alt": "男装展示四分之一拉链毛衣"
+          }
+        },
+        {
+          "id": 363,
+          "section": "stable",
+          "rank": 4,
+          "keyword": "cable knit sweater",
+          "keywordZh": "绞花针织毛衣",
+          "categoryZh": "女装毛衣",
+          "gender": "女装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 knit two-piece set（针织两件套）造型帖410点赞/15评论，针织面料讨论可作旁证。",
+          "compositeScore": 79.5,
+          "scores": {
+            "rising": 74,
+            "consensus": 84,
+            "persistence": 86,
+            "season": 90,
+            "competition": 76
+          },
+          "reason": "cable knit sweater（绞花针织毛衣）冬季趋势媒体点名 cable knit（绞花针织）与 argyle（菱格纹）为核心针织，40+女装针织套装讨论在榜。",
+          "suggestedPrice": "$42.99",
+          "priceBand": "$32-$52",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）",
+            "Etsy（手工电商平台）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://waydiaco.com/cdn/shop/products/ae1c94e5ad1445f5a94c4625865100fd-Max_720x.jpg?v=1668570020&width=800",
+            "imageUrl": "https://waydiaco.com/cdn/shop/products/ae1c94e5ad1445f5a94c4625865100fd-Max_720x.jpg?v=1668570020&width=800",
+            "sourceUrl": "https://waydiaco.com/products/cable-knit-openwork-round-neck-sweater",
+            "alt": "绞花针织毛衣图片样例"
+          }
+        },
+        {
+          "id": 364,
+          "section": "stable",
+          "rank": 5,
+          "keyword": "straight leg jeans",
+          "keywordZh": "直筒牛仔裤",
+          "categoryZh": "女装牛仔裤",
+          "gender": "女装",
+          "silhouette": "straight leg",
+          "silhouetteZh": "直筒廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 striped shirt（条纹衬衫）日常造型帖1400点赞/67评论、wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论，下装版型讨论活跃。",
+          "compositeScore": 78,
+          "scores": {
+            "rising": 70,
+            "consensus": 84,
+            "persistence": 88,
+            "season": 82,
+            "competition": 66
+          },
+          "reason": "straight leg jeans（直筒牛仔裤）为40+稳妥下装，竞品 Everlane（埃弗兰）直筒牛仔裤样本价$88，镜像榜男装 regular fit jeans（常规版型牛仔裤）多条在榜。",
+          "suggestedPrice": "$42.99",
+          "priceBand": "$32-$52",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "竞品独立站",
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "imageUrl": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "sourceUrl": "https://slayd.in/product/1393242",
+            "alt": "直筒牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 365,
+          "section": "stable",
+          "rank": 6,
+          "keyword": "cargo pants",
+          "keywordZh": "工装裤",
+          "categoryZh": "男装工装裤",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "cotton twill",
+          "fabricZh": "棉斜纹",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）造型帖74点赞/2评论，另有 cargo jeans（工装牛仔裤）造型帖13点赞/4评论。",
+          "compositeScore": 77.5,
+          "scores": {
+            "rising": 80,
+            "consensus": 80,
+            "persistence": 82,
+            "season": 80,
+            "competition": 68
+          },
+          "reason": "cargo pants（工装裤）男装款在第三方镜像总榜居第82且为本周新入榜（$31.99），脸书40+男装造型直接出现 cargo pants（工装裤）。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://assets.myntassets.com/assets/images/2026/JANUARY/29/j2hFPK0s_3645dcdc64af4cb4bf54c1065717027b.jpg",
+            "imageUrl": "https://assets.myntassets.com/assets/images/2026/JANUARY/29/j2hFPK0s_3645dcdc64af4cb4bf54c1065717027b.jpg",
+            "sourceUrl": "https://flipshope.com/myntra--stylecast-men-cargos-trousers--7--37461857",
+            "alt": "工装裤图片样例"
+          }
+        },
+        {
+          "id": 366,
+          "section": "stable",
+          "rank": 7,
+          "keyword": "crewneck sweatshirt",
+          "keywordZh": "圆领卫衣",
+          "categoryZh": "中性卫衣",
+          "gender": "中性",
+          "silhouette": "drop shoulder",
+          "silhouetteZh": "落肩廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 comfort（舒适）主题穿搭帖2800点赞/570评论，舒适上装需求可作旁证。",
+          "compositeScore": 76.5,
+          "scores": {
+            "rising": 72,
+            "consensus": 84,
+            "persistence": 88,
+            "season": 86,
+            "competition": 58
+          },
+          "reason": "crewneck sweatshirt（圆领卫衣）男装抓绒款在第三方镜像总榜居第3（上升1名、$13.09），基础抓绒上装需求稳定但价格竞争激烈。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$25-$45",
+          "competitionLevel": "极高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://ca.reigningchamp.com/cdn/shop/files/FA24_RC-3997_HCARBON_SWEATER_off_1_135b8a07-37b2-4329-9cc4-e0235fa66647.jpg?v=1725914651&width=540",
+            "imageUrl": "https://ca.reigningchamp.com/cdn/shop/files/FA24_RC-3997_HCARBON_SWEATER_off_1_135b8a07-37b2-4329-9cc4-e0235fa66647.jpg?v=1725914651&width=540",
+            "sourceUrl": "https://ca.reigningchamp.com/collections/mens-hoodies-sweatshirts?page=3",
+            "alt": "圆领卫衣图片样例"
+          }
+        },
+        {
+          "id": 367,
+          "section": "stable",
+          "rank": 8,
+          "keyword": "corduroy overshirt",
+          "keywordZh": "灯芯绒衬衫外套",
+          "categoryZh": "男装衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "corduroy",
+          "fabricZh": "灯芯绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 plaid shirt（格纹衬衫）叠穿 cardigan（开衫）帖1200点赞/290评论，质感叠穿可作旁证。",
+          "compositeScore": 76,
+          "scores": {
+            "rising": 70,
+            "consensus": 82,
+            "persistence": 84,
+            "season": 88,
+            "competition": 78
+          },
+          "reason": "corduroy overshirt（灯芯绒衬衫外套）竞品 Pendleton（彭德尔顿）灯芯绒衬衫夹克$126（原价$168），趋势媒体点名 corduroy（灯芯绒）为冬季质感面料。",
+          "suggestedPrice": "$54.99",
+          "priceBand": "$42-$68",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "竞品独立站",
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "imageUrl": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "sourceUrl": "https://bassiprezzi.it/go/345770/",
+            "alt": "灯芯绒衬衫外套图片样例"
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "id": 368,
+          "section": "candidate",
+          "rank": 1,
+          "keyword": "fleece lined tights",
+          "keywordZh": "加绒连裤袜",
+          "categoryZh": "女装连裤袜",
+          "gender": "女装",
+          "silhouette": "skinny fit",
+          "silhouetteZh": "紧身廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装冬季保暖造型帖1900点赞/22评论可作旁证。",
+          "compositeScore": 87,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "fleece lined tights（加绒连裤袜）镜像榜7天上升137与230名，保暖需求最猛。",
+          "suggestedPrice": "$19.99",
+          "priceBand": "$8-$25",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "imageUrl": "https://m.media-amazon.com/images/I/515SI9kHhDL._AC_SL1000_.jpg",
+            "sourceUrl": "https://www.coldwaterstorage.co.uk/?c=169974228",
+            "alt": "加绒连裤袜图片样例"
+          }
+        },
+        {
+          "id": 369,
+          "section": "candidate",
+          "rank": 2,
+          "keyword": "fleece hoodie",
+          "keywordZh": "抓绒连帽卫衣",
+          "categoryZh": "男装连帽卫衣",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲造型帖74点赞/2评论可作旁证。",
+          "compositeScore": 85,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "fleece hoodie（抓绒连帽卫衣）男装款居镜像服装总榜第1（$17.21）。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$17-$45",
+          "competitionLevel": "极高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 1,
+          "firstSeenDate": "2026-12-31",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "imageUrl": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "sourceUrl": "https://societyofwolves.com.au/products/hooded-fleece-grey",
+            "alt": "抓绒连帽卫衣图片样例"
+          }
+        },
+        {
+          "id": 370,
+          "section": "candidate",
+          "rank": 3,
+          "keyword": "faux fur coat",
+          "keywordZh": "仿皮草大衣",
+          "categoryZh": "女装大衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "faux fur",
+          "fabricZh": "仿皮草",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装冬季 fur coat（皮草大衣）造型帖1900点赞/22评论。",
+          "compositeScore": 84.5,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "faux fur coat（仿皮草大衣）趋势媒体多源点名，竞品长款样本$134。",
+          "suggestedPrice": "$89.99",
+          "priceBand": "$69-$134",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://stengelbklaw.com/?shop/items/O61634270711/",
+            "alt": "仿皮草大衣图片样例"
+          }
+        },
+        {
+          "id": 371,
+          "section": "candidate",
+          "rank": 4,
+          "keyword": "argyle sweater",
+          "keywordZh": "菱格纹毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 argyle sweater vest（菱格纹针织背心）造型帖960点赞/23评论。",
+          "compositeScore": 84,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "argyle sweater（菱格纹毛衣）趋势媒体与脸书双命中。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$35-$55",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "imageUrl": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "sourceUrl": "https://samuel-holland.com/de/products/harwin-mens-argyle-knit-sweater",
+            "alt": "菱格纹毛衣图片样例"
+          }
+        },
+        {
+          "id": 372,
+          "section": "candidate",
+          "rank": 5,
+          "keyword": "wide leg jeans",
+          "keywordZh": "阔腿牛仔裤",
+          "categoryZh": "女装牛仔裤",
+          "gender": "女装",
+          "silhouette": "wide leg",
+          "silhouetteZh": "阔腿廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论。",
+          "compositeScore": 83.5,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "wide leg jeans（阔腿牛仔裤）镜像榜两条链接分别上升25与130名。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$55",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "imageUrl": "https://img0.junaroad.com/uiproducts/22323167/zoom_0-1779365885.jpg",
+            "sourceUrl": "https://www.limeroad.com/jeans-denim-classics-wide-leg-edit-by-sukhda-st6b06a291d42aed9694695b16.amp",
+            "alt": "阔腿牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 373,
+          "section": "candidate",
+          "rank": 6,
+          "keyword": "sherpa lined shacket",
+          "keywordZh": "摇粒绒内衬衬衫外套",
+          "categoryZh": "男装衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "sherpa fleece",
+          "fabricZh": "摇粒绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）叠穿帖1200点赞/290评论可作旁证。",
+          "compositeScore": 83,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "sherpa lined shacket（摇粒绒内衬衬衫外套）契合 plaid workwear（格纹工装）点击+155%信号。",
+          "suggestedPrice": "$49.99",
+          "priceBand": "$39-$59",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 3,
+          "firstSeenDate": "2026-12-29",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "imageUrl": "https://www.mensurbanwear.com/cdn/shop/files/BB-1101-or-bk.jpg?v=1796679929&width=800",
+            "sourceUrl": "https://www.mensurbanwear.com/products/mens-flannel-sherpa-lined-plaid-shirt-jacket-orangeblack",
+            "alt": "摇粒绒内衬衬衫外套图片样例"
+          }
+        },
+        {
+          "id": 374,
+          "section": "candidate",
+          "rank": 7,
+          "keyword": "flannel shirt",
+          "keywordZh": "法兰绒衬衫",
+          "categoryZh": "男装衬衫",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "flannel",
+          "fabricZh": "法兰绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）造型帖1200点赞/290评论。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "flannel shirt（法兰绒衬衫）男装款居镜像总榜第14（$36.99）。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+            "Facebook（脸书）",
+            "竞品独立站"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://printablepro.net/shirt-printing-in-rawalpindi-islamabad-custom-tshirt-printing-near-me/",
+            "alt": "法兰绒衬衫图片样例"
+          }
+        },
+        {
+          "id": 375,
+          "section": "candidate",
+          "rank": 8,
+          "keyword": "plaid skirt",
+          "keywordZh": "格纹半裙",
+          "categoryZh": "女装半裙",
+          "gender": "女装",
+          "silhouette": "A-line",
+          "silhouetteZh": "A字廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+讨论 plaid（格纹）造型帖1200点赞/290评论可作旁证。",
+          "compositeScore": 82.5,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "plaid skirt（格纹半裙）趋势媒体点名，plaid aesthetic（格纹美学）搜索+50%。",
+          "suggestedPrice": "$34.99",
+          "priceBand": "$25-$45",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "冬季趋势媒体",
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 4,
+          "firstSeenDate": "2026-12-28",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "imageUrl": "https://ae01.alicdn.com/kf/H5bdaac6c41194ffb85ba1ebbba304d50r.jpg_800x800.jpg",
+            "sourceUrl": "https://polosale.ru/product/4000473402371",
+            "alt": "格纹半裙图片样例"
+          }
+        },
+        {
+          "id": 376,
+          "section": "candidate",
+          "rank": 9,
+          "keyword": "quarter zip sweater",
+          "keywordZh": "四分之一拉链毛衣",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 ribbed polo sweater（罗纹 polo 毛衣）帖490点赞/34评论可作旁证。",
+          "compositeScore": 82,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "quarter zip sweater（四分之一拉链毛衣）为年度搜索搭配榜第3名。",
+          "suggestedPrice": "$44.99",
+          "priceBand": "$32-$56",
+          "competitionLevel": "高",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Google Trends（谷歌趋势）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 5,
+          "firstSeenDate": "2026-12-27",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "imageUrl": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "sourceUrl": "https://gentlemanlondon.co.uk/products/mens-quarter-zip-sweater",
+            "alt": "男装展示四分之一拉链毛衣"
+          }
+        },
+        {
+          "id": 377,
+          "section": "candidate",
+          "rank": 10,
+          "keyword": "fair isle vest",
+          "keywordZh": "费尔岛针织背心",
+          "categoryZh": "中性针织背心",
+          "gender": "中性",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 knit two-piece set（针织两件套）帖410点赞/15评论可作旁证。",
+          "compositeScore": 81.5,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "fair isle vest（费尔岛针织背心）收藏+225%，男装开衫样本$39.06。",
+          "suggestedPrice": "$39.99",
+          "priceBand": "$29-$49",
+          "competitionLevel": "中",
+          "regions": [
+            "US"
+          ],
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Etsy（手工电商平台）",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": 2,
+          "firstSeenDate": "2026-12-30",
+          "isTop3": false,
+          "riskReason": null,
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "imageUrl": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "sourceUrl": "https://www.etsy.com/se/r/similar/1445671118",
+            "alt": "费尔岛针织背心图片样例"
+          }
+        }
+      ],
+      "watch": [
+        {
+          "id": 378,
+          "section": "watch",
+          "rank": 1,
+          "keyword": "velvet midi dress",
+          "keywordZh": "丝绒中长裙",
+          "categoryZh": "女装连衣裙",
+          "gender": "女装",
+          "silhouette": "A-line",
+          "silhouetteZh": "A字廓形",
+          "fabric": "velvet",
+          "fabricZh": "丝绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装冬季造型帖1900点赞/22评论，跨年夜裙装需求临近尾声。",
+          "compositeScore": 63,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "velvet midi dress（丝绒中长裙）冬季趋势媒体 velvet（天鹅绒）为核心面料，节日场景仍在。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": null,
+          "regions": [],
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": null,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "季节窗口收窄：跨年夜后需求回落，只观察不进推荐。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://m.media-amazon.com/images/I/51D1Da280OL._AC_SL1000_.jpg",
+            "imageUrl": "https://m.media-amazon.com/images/I/51D1Da280OL._AC_SL1000_.jpg",
+            "sourceUrl": "https://www.desertcart.tn/brand/dza",
+            "alt": "丝绒中长裙图片样例"
+          }
+        },
+        {
+          "id": 379,
+          "section": "watch",
+          "rank": 2,
+          "keyword": "graphic print tee",
+          "keywordZh": "图案印花T恤",
+          "categoryZh": "男装T恤",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "cotton",
+          "fabricZh": "棉",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 graphic tee（图案T恤）配 cargo pants（工装裤）帖74点赞/2评论；图案须避开品牌与卡通形象。",
+          "compositeScore": 58,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "graphic print tee（图案印花T恤）仅观察：图案须原创，禁用卡通与品牌图案。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": null,
+          "regions": [],
+          "sources": [
+            "Facebook（脸书）"
+          ],
+          "consecutiveDays": null,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "侵权风险：卡通/品牌图案只作风险提示，永不推荐开发。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://img2.junaroad.com/uiproducts/19580676/zoom_2-1680009655.jpg",
+            "imageUrl": "https://img2.junaroad.com/uiproducts/19580676/zoom_2-1680009655.jpg",
+            "sourceUrl": "https://www.limeroad.com/white-cottoncotton-blend-huetrap-p19580676",
+            "alt": "图案印花T恤图片样例"
+          }
+        },
+        {
+          "id": 380,
+          "section": "watch",
+          "rank": 3,
+          "keyword": "fleece vest",
+          "keywordZh": "抓绒背心",
+          "categoryZh": "男装背心",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装冬季叠穿帖1200点赞/290评论。",
+          "compositeScore": 60,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "fleece vest（抓绒背心）叠穿需求在，但信号弱于 fair isle vest（费尔岛针织背心）。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": null,
+          "regions": [],
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": null,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "信号不足：只观察，待多源共识再评估。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://assets.myntassets.com/f_webp,dpr_2.8,q_60,w_210,c_limit,fl_progressive/assets/images/2025/SEPTEMBER/20/SQ88xXiH_625a145aa82342ce946dc4c3e622eeb0.jpg",
+            "imageUrl": "https://assets.myntassets.com/f_webp,dpr_2.8,q_60,w_210,c_limit,fl_progressive/assets/images/2025/SEPTEMBER/20/SQ88xXiH_625a145aa82342ce946dc4c3e622eeb0.jpg",
+            "sourceUrl": "https://www.myntra.com/mens-jackets-at-80-off?p=2",
+            "alt": "抓绒背心图片样例"
+          }
+        },
+        {
+          "id": 381,
+          "section": "watch",
+          "rank": 4,
+          "keyword": "monogram print top",
+          "keywordZh": "品牌字母印花上衣",
+          "categoryZh": "女装上衣",
+          "gender": "女装",
+          "silhouette": "slim fit",
+          "silhouetteZh": "修身廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；仿大牌老花为侵权风险，只观察不推荐。",
+          "compositeScore": 40,
+          "scores": {
+            "rising": null,
+            "consensus": null,
+            "persistence": null,
+            "season": null,
+            "competition": null
+          },
+          "reason": "monogram print top（品牌字母印花上衣）只作侵权风险提示。",
+          "suggestedPrice": null,
+          "priceBand": null,
+          "competitionLevel": null,
+          "regions": [],
+          "sources": [
+            "冬季趋势媒体"
+          ],
+          "consecutiveDays": null,
+          "firstSeenDate": null,
+          "isTop3": false,
+          "riskReason": "侵权风险：品牌字母组合印花永不推荐开发。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量",
+            "图片样例"
+          ],
+          "developed": false,
+          "devNote": null,
+          "image": {
+            "url": "https://i.pinimg.com/736x/bf/3c/2e/bf3c2ef6c1c1ceeaf0ae05b230fa3d6b.jpg",
+            "imageUrl": "https://i.pinimg.com/736x/bf/3c/2e/bf3c2ef6c1c1ceeaf0ae05b230fa3d6b.jpg",
+            "sourceUrl": "http://semashow.com/monogram-giant-print-dress-louis-vuitton/",
+            "alt": "monogram print top（老花满印上衣）风险样例"
+          }
+        }
+      ],
+      "seasonal": [
+        {
+          "id": 100,
+          "keyword": "puffer jacket",
+          "keywordZh": "羽绒夹克",
+          "categoryZh": "男装羽绒夹克",
+          "gender": "男装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "nylon",
+          "fabricZh": "尼龙",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 long overcoat（长款大衣）冬季造型帖140点赞/84评论，保暖外套需求可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 82,
+          "note": "puffer jacket（羽绒夹克）冬季保暖核心品类，竞品女装长款样本价$100（Quince（昆斯）），男装价格未逐一核实。",
+          "image": {
+            "url": "https://hudsonandtate.com/cdn/shop/files/mens-padded-winter-puffer-jacket-gray-hudson-tate-11.jpg?width=800",
+            "imageUrl": "https://hudsonandtate.com/cdn/shop/files/mens-padded-winter-puffer-jacket-gray-hudson-tate-11.jpg?width=800",
+            "sourceUrl": "https://hudsonandtate.com/products/mens-padded-winter-puffer-jacket",
+            "alt": "男装展示 puffer jacket（羽绒夹克）"
+          }
+        },
+        {
+          "id": 101,
+          "keyword": "long wool coat",
+          "keywordZh": "长款羊毛大衣",
+          "categoryZh": "女装大衣",
+          "gender": "女装",
+          "silhouette": "long coat",
+          "silhouetteZh": "长款廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 long overcoat（长款大衣）配 faux fur collar（仿皮草领）帖140点赞/84评论；40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 81,
+          "note": "long wool coat（长款羊毛大衣）40+冬季主力外套，竞品样本价$175（Quince（昆斯）意大利羊毛大衣）。",
+          "image": {
+            "url": "https://lijing-shop.com/cdn/shop/files/1_3aca6d1b-506f-4c00-ad20-120aecd3da55_720x.jpg?v=1712803590&width=800",
+            "imageUrl": "https://lijing-shop.com/cdn/shop/files/1_3aca6d1b-506f-4c00-ad20-120aecd3da55_720x.jpg?v=1712803590&width=800",
+            "sourceUrl": "https://lijing-shop.com/products/wool-coat-women-wool-jacket-coat-dress-red-coat-winter-coat-flare-coat-buttoned-jacket-wool-overcoat-y2177",
+            "alt": "长款羊毛大衣图片样例"
+          }
+        },
+        {
+          "id": 102,
+          "keyword": "oversized sweatshirt",
+          "keywordZh": "宽松卫衣",
+          "categoryZh": "女装卫衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 comfort（舒适）主题穿搭帖2800点赞/570评论，宽松上装需求可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 80,
+          "note": "oversized sweatshirt（超宽松卫衣）女装款在第三方镜像总榜居第51且为本周新入榜（henley collar（亨利领）款$19.99）。",
+          "image": {
+            "url": "https://aflairboutique.com/cdn/shop/files/women-s-sweatshirt-oversized-crew-neck-dropped-shoulder-03.webp?v=1789153098&width=800",
+            "imageUrl": "https://aflairboutique.com/cdn/shop/files/women-s-sweatshirt-oversized-crew-neck-dropped-shoulder-03.webp?v=1789153098&width=800",
+            "sourceUrl": "https://aflairboutique.com/products/cozy-oversized-sweatshirt-for-women-with-crew-neck-long-sleeve-dropped-shoulder-relaxed-style",
+            "alt": "宽松卫衣图片样例"
+          }
+        },
+        {
+          "id": 103,
+          "keyword": "duffle coat",
+          "keywordZh": "牛角扣大衣",
+          "categoryZh": "男装大衣",
+          "gender": "男装",
+          "silhouette": "long coat",
+          "silhouetteZh": "长款廓形",
+          "fabric": "wool blend",
+          "fabricZh": "羊毛混纺",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装冬季长款外套造型帖140点赞/84评论可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 78,
+          "note": "duffle coat（牛角扣大衣）学院风冬季外套，价格样本未验证。",
+          "image": {
+            "url": "https://jackmurphy.ie/cdn/shop/files/080325D_Alex_Duffel_Camel_3080-2.jpg?v=1772724071&width=800",
+            "imageUrl": "https://jackmurphy.ie/cdn/shop/files/080325D_Alex_Duffel_Camel_3080-2.jpg?v=1772724071&width=800",
+            "sourceUrl": "https://jackmurphy.ie/products/alex-wool-duffle-coat-camel-m",
+            "alt": "牛角扣大衣图片样例"
+          }
+        },
+        {
+          "id": 104,
+          "keyword": "sweater dress",
+          "keywordZh": "毛衣连衣裙",
+          "categoryZh": "女装连衣裙",
+          "gender": "女装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论，针织连衣类可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 77,
+          "note": "sweater dress（毛衣连衣裙）冬季针织裙装，竞品针织裙样本价$50（Everlane（埃弗兰））。",
+          "image": {
+            "url": "https://ssl.images-ssl-mars.com/24730/2024/12/06/b/4/b40717dd025d5cfd.jpg?x-oss-process=image/quality,Q_90/auto-orient,1/resize,m_lfit,w_500,h_500",
+            "imageUrl": "https://ssl.images-ssl-mars.com/24730/2024/12/06/b/4/b40717dd025d5cfd.jpg?x-oss-process=image/quality,Q_90/auto-orient,1/resize,m_lfit,w_500,h_500",
+            "sourceUrl": "https://www.global-lover.com/Sweater-Dresses-c68/list-----1----r5.html",
+            "alt": "针织连衣裙图片样例"
+          }
+        },
+        {
+          "id": 105,
+          "keyword": "henley shirt",
+          "keywordZh": "亨利领上衣",
+          "categoryZh": "男装上衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "cotton",
+          "fabricZh": "棉",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）造型帖490点赞/34评论，有领上装可作旁证。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 76,
+          "note": "henley shirt（亨利领上衣）为 Google（谷歌）年度搜索 How to style（如何搭配）第8名，镜像榜 henley collar（亨利领）卫衣居第51。",
+          "image": {
+            "url": "https://correctaura.com/cdn/shop/files/sq-73003694621049.jpg?v=1797319748&width=800",
+            "imageUrl": "https://correctaura.com/cdn/shop/files/sq-73003694621049.jpg?v=1797319748&width=800",
+            "sourceUrl": "https://correctaura.com/products/mens-henley-shirt-classic-long-sleeve-pullover-areleon",
+            "alt": "亨利领上衣图片样例"
+          }
+        },
+        {
+          "id": 106,
+          "keyword": "knit polo shirt",
+          "keywordZh": "针织马球衫",
+          "categoryZh": "男装毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 ribbed polo sweater（罗纹 polo 毛衣）配 loose trousers（宽松长裤）造型帖490点赞/34评论，直接命中。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 75,
+          "note": "knit polo shirt（针织 polo 衫）40+男装有领针织，脸书造型直接命中，价格样本未验证。",
+          "image": {
+            "url": "https://br-billowing-butterfly-bhck4te6.storage.c-10.eu-central-1.aws.neon.tech/uploads/ketan-polo-bieg--1-1783010997378-681756657.webp",
+            "imageUrl": "https://br-billowing-butterfly-bhck4te6.storage.c-10.eu-central-1.aws.neon.tech/uploads/ketan-polo-bieg--1-1783010997378-681756657.webp",
+            "sourceUrl": "https://www.9-eg.com/collections/men?category=polo-shirts",
+            "alt": "针织翻领衫图片样例"
+          }
+        },
+        {
+          "id": 107,
+          "keyword": "ribbed turtleneck sweater",
+          "keywordZh": "罗纹高领毛衣",
+          "categoryZh": "女装毛衣",
+          "gender": "女装",
+          "silhouette": "slim fit",
+          "silhouetteZh": "修身廓形",
+          "fabric": "ribbed knit",
+          "fabricZh": "罗纹针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装冬季造型与 knit（针织）面料讨论活跃，knit two-piece set（针织两件套）帖410点赞/15评论。",
+          "seasonWindow": "2026-2027冬季",
+          "score": 74,
+          "note": "ribbed turtleneck sweater（罗纹高领毛衣）冬季叠穿内搭，镜像榜 ribbed knit top（罗纹针织上衣）女装款居第61（$9.99）。",
+          "image": {
+            "url": "https://img3.junaroad.com/uiproducts/17929416/zoom_0-1629372685.jpg",
+            "imageUrl": "https://img3.junaroad.com/uiproducts/17929416/zoom_0-1629372685.jpg",
+            "sourceUrl": "https://www.limeroad.com/do-it-like-khushi-by-ankita-st65d85519cc8b5e081e114ebd",
+            "alt": "罗纹高领毛衣图片样例"
+          }
+        }
+      ],
+      "competitors": [
+        {
+          "id": 81,
+          "name": "Pendleton（彭德尔顿）",
+          "keyword": "corduroy overshirt",
+          "keywordZh": "灯芯绒衬衫外套",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "corduroy",
+          "fabricZh": "灯芯绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装质感叠穿帖1200点赞/290评论。",
+          "priceBand": "$126.00",
+          "medianPrice": "$126.00",
+          "discount": null,
+          "note": "Pendleton（彭德尔顿）men's corduroy shirt jacket（男式灯芯绒衬衫夹克）样本价$126.00（原价$168.00），搜索样本价，未核实库存。",
+          "sourceUrl": "https://www.pendleton-usa.com/",
+          "image": {
+            "url": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "imageUrl": "https://www.ovs.it/dw/image/v2/BKML_PRD/on/demandware.static/-/Sites-ovs-master/default/dw95e51237/media/products/002/848/002848996_F.jpg?sw=600",
+            "sourceUrl": "https://bassiprezzi.it/go/345770/",
+            "alt": "灯芯绒衬衫外套图片样例"
+          }
+        },
+        {
+          "id": 82,
+          "name": "Pendleton（彭德尔顿）",
+          "keyword": "flannel shirt",
+          "keywordZh": "法兰绒衬衫",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "flannel",
+          "fabricZh": "法兰绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）造型帖1200点赞/290评论。",
+          "priceBand": "$88.50",
+          "medianPrice": "$88.50",
+          "discount": null,
+          "note": "Pendleton（彭德尔顿）men's cotton flannel shirt（男式棉法兰绒衬衫）样本价$88.50（原价$118.00），搜索样本价。",
+          "sourceUrl": "https://www.pendleton-usa.com/",
+          "image": {
+            "url": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/seo/APEXFWDT-Men-s-Flannel-Plaid-Shirts-Button-Down-Regular-Fit-Long-Sleeve-Casual-Shirts-Western-Casual-Work-Shirts_4486fc5f-58c9-47d3-9c75-1a3694fd6994.a17ec382fdc59afc48e638670a897b58.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://printablepro.net/shirt-printing-in-rawalpindi-islamabad-custom-tshirt-printing-near-me/",
+            "alt": "法兰绒衬衫图片样例"
+          }
+        },
+        {
+          "id": 83,
+          "name": "Quince（昆斯）",
+          "keyword": "faux fur coat",
+          "keywordZh": "仿皮草大衣",
+          "gender": "女装",
+          "silhouette": "oversized",
+          "silhouetteZh": "超宽松廓形",
+          "fabric": "faux fur",
+          "fabricZh": "仿皮草",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论。",
+          "priceBand": "$100-$134",
+          "medianPrice": "$134",
+          "discount": null,
+          "note": "Quince（昆斯）faux fur long coat（仿皮草长大衣）样本价$134，hooded faux fur jacket（连帽仿皮草夹克）$100，搜索样本价。",
+          "sourceUrl": "https://www.quince.com/",
+          "image": {
+            "url": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "imageUrl": "https://i5.walmartimages.com/asr/9f6a691d-bd61-436f-ba56-e07e33618845.31b648aef705cb29b61f48af36261191.jpeg?odnWidth=800&odnHeight=800",
+            "sourceUrl": "https://stengelbklaw.com/?shop/items/O61634270711/",
+            "alt": "仿皮草大衣图片样例"
+          }
+        },
+        {
+          "id": 84,
+          "name": "Everlane（埃弗兰）",
+          "keyword": "straight leg jeans",
+          "keywordZh": "直筒牛仔裤",
+          "gender": "女装",
+          "silhouette": "straight leg",
+          "silhouetteZh": "直筒廓形",
+          "fabric": "denim",
+          "fabricZh": "牛仔布",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装下装版型讨论活跃，wide leg jeans（阔腿牛仔裤）帖2800点赞/570评论。",
+          "priceBand": "$88",
+          "medianPrice": "$88",
+          "discount": null,
+          "note": "Everlane（埃弗兰）straight leg jeans（直筒牛仔裤）样本价$88，搜索样本价。",
+          "sourceUrl": "https://www.everlane.com/",
+          "image": {
+            "url": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "imageUrl": "https://d19dlu1w9mnmln.cloudfront.net/b_1782229942323829_077c985f13b7",
+            "sourceUrl": "https://slayd.in/product/1393242",
+            "alt": "直筒牛仔裤图片样例"
+          }
+        },
+        {
+          "id": 85,
+          "name": "Target（塔吉特）",
+          "keyword": "zip up hoodie",
+          "keywordZh": "拉链连帽卫衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲造型帖74点赞/2评论。",
+          "priceBand": "$25-$40",
+          "medianPrice": "$32.50",
+          "discount": null,
+          "note": "Target（塔吉特）men's fleece full zip hoodie（男式抓绒全拉链连帽卫衣）样本价$25-$40（多款），搜索样本价。",
+          "sourceUrl": "https://www.target.com/",
+          "image": {
+            "url": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "imageUrl": "https://zeratta.com/cdn/shop/files/Model_posing_for_commercial_catalog_b7c4a597_2K.jpg?v=1796350705&width=800",
+            "sourceUrl": "https://zeratta.com/es-us/products/mens-fleece-zip-hoodie",
+            "alt": "拉链连帽卫衣图片样例"
+          }
+        },
+        {
+          "id": 86,
+          "name": "Etsy（手工电商平台）卖家样本",
+          "keyword": "fair isle vest",
+          "keywordZh": "费尔岛针织背心",
+          "gender": "中性",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论。",
+          "priceBand": "$39.06",
+          "medianPrice": "$39.06",
+          "discount": null,
+          "note": "Etsy（手工电商平台）men's fair isle cardigan（男士费尔岛图案开衫）样本价$39.06（原价$78.11），market（市场聚合）页样本，非官方销量榜。",
+          "sourceUrl": "https://www.etsy.com/market/cardigan_sweater",
+          "image": {
+            "url": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "imageUrl": "https://i.etsystatic.com/28649142/r/il/674dad/6456085187/il_600x600.6456085187_6va9.jpg",
+            "sourceUrl": "https://www.etsy.com/se/r/similar/1445671118",
+            "alt": "费尔岛针织背心图片样例"
+          }
+        },
+        {
+          "id": 87,
+          "name": "Etsy（手工电商平台）卖家样本",
+          "keyword": "quarter zip sweater",
+          "keywordZh": "四分之一拉链毛衣",
+          "gender": "男装",
+          "silhouette": "regular fit",
+          "silhouetteZh": "常规廓形",
+          "fabric": "knit",
+          "fabricZh": "针织",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装 ribbed polo sweater（罗纹 polo 毛衣）帖490点赞/34评论。",
+          "priceBand": "$32.99",
+          "medianPrice": "$32.99",
+          "discount": null,
+          "note": "Etsy（手工电商平台）men's fleece quarter-zip pullover（男士抓绒四分之一拉链套头衫）样本价$32.99（原价$65.99），market（市场聚合）页样本。",
+          "sourceUrl": "https://www.etsy.com/market/custom_quarter_zip",
+          "image": {
+            "url": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "imageUrl": "https://gentlemanlondon.co.uk/cdn/shop/files/Men_sQuarterZipSweater5.png?width=800",
+            "sourceUrl": "https://gentlemanlondon.co.uk/products/mens-quarter-zip-sweater",
+            "alt": "男装展示四分之一拉链毛衣"
+          }
+        },
+        {
+          "id": 88,
+          "name": "第三方镜像样本",
+          "keyword": "fleece hoodie",
+          "keywordZh": "抓绒连帽卫衣",
+          "gender": "男装",
+          "silhouette": "relaxed fit",
+          "silhouetteZh": "宽松廓形",
+          "fabric": "fleece",
+          "fabricZh": "抓绒",
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+男装休闲叠穿帖74点赞/2评论。",
+          "priceBand": "$17.21",
+          "medianPrice": "$17.21",
+          "discount": null,
+          "note": "第三方镜像服装总榜第1名 men's fleece hoodie（男式抓绒连帽卫衣）样本价$17.21（2026-12-29），基础款价格锚点。",
+          "sourceUrl": "https://www.webotee.com/amazon-best-sellers/us/clothing-shoes-jewelry/",
+          "image": {
+            "url": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "imageUrl": "https://societyofwolves.com.au/cdn/shop/files/SOW_ECOM_WEB_324.jpg?v=1759130688&width=800",
+            "sourceUrl": "https://societyofwolves.com.au/products/hooded-fleece-grey",
+            "alt": "抓绒连帽卫衣图片样例"
+          }
+        }
+      ],
+      "printTrends": [
+        {
+          "id": 84,
+          "rank": 1,
+          "name": "plaid",
+          "nameZh": "格纹",
+          "gender": "中性",
+          "trendScore": 90,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "衬衫",
+            "半裙",
+            "外套",
+            "裤装"
+          ],
+          "reason": "plaid（格纹）Pinterest（图片社交平台）plaid aesthetic（格纹美学）搜索+50%、plaid workwear（格纹工装）外链点击+155%、bomber jacket plaid（格纹飞行员夹克）收藏+170%，当日最强印花。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）",
+            "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+男装 plaid shirt（格纹衬衫）配 cardigan（开衫）造型帖1200点赞/290评论，另有同类造型帖670点赞/200评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://mensarray.com/wp-content/uploads/2026/10/flannel-vs-plaid-v4.jpg",
+            "imageUrl": "https://mensarray.com/wp-content/uploads/2026/10/flannel-vs-plaid-v4.jpg",
+            "sourceUrl": "https://mensarray.com/flannel-vs-plaid/",
+            "alt": "格纹图片样例"
+          }
+        },
+        {
+          "id": 85,
+          "rank": 2,
+          "name": "argyle",
+          "nameZh": "菱格纹",
+          "gender": "男装",
+          "trendScore": 88,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "毛衣",
+            "针织衫",
+            "开衫"
+          ],
+          "reason": "argyle（菱格纹）冬季趋势媒体称 argyle knit（菱格纹针织）强势回归，40+女装 argyle sweater vest（菱格纹针织背心）造型直接命中。",
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 argyle sweater vest（菱格纹针织背心）配 pinstripe wide leg pants（细条纹阔腿裤）帖960点赞/23评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "imageUrl": "https://samuel-holland.com/cdn/shop/files/mens-argyle-knit-sweater-6.webp?v=1789841061&width=720",
+            "sourceUrl": "https://samuel-holland.com/de/products/harwin-mens-argyle-knit-sweater",
+            "alt": "菱格纹图片样例"
+          }
+        },
+        {
+          "id": 86,
+          "rank": 3,
+          "name": "pinstripe",
+          "nameZh": "细条纹",
+          "gender": "中性",
+          "trendScore": 86,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "西装外套",
+            "长裤",
+            "连衣裙"
+          ],
+          "reason": "pinstripe（细条纹）男女装脸书双命中：40+女装 pinstripe（细条纹）造型与40+男装 pinstripe shirt（细条纹衬衫）配同款长裤均为高热帖。",
+          "sources": [
+            "Facebook（脸书）",
+            "冬季趋势媒体"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 pinstripe（细条纹）日常造型帖8300点赞/140评论；40+男装 pinstripe shirt（细条纹衬衫）配 pinstripe pants（细条纹长裤）帖7400点赞/640评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://saltattire.com/cdn/shop/files/1-3BLA-00-0011-1_b7cf2c09-f80d-4bbd-9404-9e14a7548657.jpg?v=1746071194&width=535",
+            "imageUrl": "https://saltattire.com/cdn/shop/files/1-3BLA-00-0011-1_b7cf2c09-f80d-4bbd-9404-9e14a7548657.jpg?v=1746071194&width=535",
+            "sourceUrl": "https://saltattire.com/collections/blazers-coords",
+            "alt": "细条纹图片样例"
+          }
+        },
+        {
+          "id": 87,
+          "rank": 4,
+          "name": "striped",
+          "nameZh": "条纹",
+          "gender": "女装",
+          "trendScore": 85,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "毛衣",
+            "上衣",
+            "连衣裙"
+          ],
+          "reason": "striped（条纹）Pinterest（图片社交平台）striped rugby shirt outfit（条纹橄榄球衫穿搭）搜索+185%，脸书男女装条纹上装均有命中。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 striped shirt（条纹衬衫）造型帖1400点赞/67评论；40+男装 striped polo sweater（条纹 polo 毛衣）帖490点赞/34评论。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://img.staticdj.com/57f851bf2ea3c5b9c31e5c82f51b17b0_540x.jpeg",
+            "imageUrl": "https://img.staticdj.com/57f851bf2ea3c5b9c31e5c82f51b17b0_540x.jpeg",
+            "sourceUrl": "https://www.up83.com/products/women-striped-cardigan-shirt",
+            "alt": "条纹图片样例"
+          }
+        },
+        {
+          "id": 88,
+          "rank": 5,
+          "name": "fair isle pattern",
+          "nameZh": "费尔岛提花图案",
+          "gender": "中性",
+          "trendScore": 82,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "毛衣",
+            "针织背心",
+            "开衫"
+          ],
+          "reason": "fair isle pattern（费尔岛提花图案）Pinterest（图片社交平台）geometric fair isle vest（几何费尔岛针织背心）收藏+225%，Etsy（手工电商平台）男装样本价$39.06。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Etsy（手工电商平台）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 knit two-piece set（针织两件套）帖410点赞/15评论，针织图案可作旁证。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://dbsguy.com/wp-content/uploads/2026/11/blog134-item-27.webp",
+            "imageUrl": "https://dbsguy.com/wp-content/uploads/2026/11/blog134-item-27.webp",
+            "sourceUrl": "https://dbsguy.com/you-cant-ignore-the-cooler-weather-anymore-here-are-29-warm-pieces-to-add-to-your-wardrobe/",
+            "alt": "费尔岛提花图案图片样例"
+          }
+        },
+        {
+          "id": 89,
+          "rank": 6,
+          "name": "leopard print",
+          "nameZh": "豹纹",
+          "gender": "女装",
+          "trendScore": 81,
+          "trendLabel": "稳定",
+          "applicableCategories": [
+            "大衣",
+            "外套",
+            "半裙"
+          ],
+          "reason": "leopard print（豹纹）冬季趋势媒体点名 animal print（动物纹）仿皮草外套，适合做 faux fur coat（仿皮草大衣）与半裙的图案变体。",
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+女装 fur coat（皮草大衣）冬季造型帖1900点赞/22评论，动物纹外套可作相邻主题。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://i.ebayimg.com/thumbs/images/g/N1gAAOSwIIphi3uS/s-l640.jpg",
+            "imageUrl": "https://i.ebayimg.com/thumbs/images/g/N1gAAOSwIIphi3uS/s-l640.jpg",
+            "sourceUrl": "https://petrionhotel.com/Sequin-Faux-Fur-Coat-Festival-Long-Jacket-With-Hood-Unisex-5426687.html",
+            "alt": "豹纹图片样例"
+          }
+        },
+        {
+          "id": 90,
+          "rank": 7,
+          "name": "mixed print",
+          "nameZh": "混搭印花",
+          "gender": "女装",
+          "trendScore": 79,
+          "trendLabel": "上升",
+          "applicableCategories": [
+            "套装",
+            "连衣裙",
+            "上衣"
+          ],
+          "reason": "mixed print（混搭印花）40+女装 argyle（菱格纹）配 pinstripe（细条纹）的混搭造型直接命中，适合针织背心与阔腿裤组合开发。",
+          "sources": [
+            "Pinterest（图片社交平台）",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）40+女装 mixed prints（混搭印花）造型帖960点赞/23评论，直接命中。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0649/2769/files/howtomixprints2_large.jpg?3602405330325473032",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0649/2769/files/howtomixprints2_large.jpg?3602405330325473032",
+            "sourceUrl": "https://dressedinjoy.com/blogs/news/19300867-get-dressedinjoy-how-to-mix-prints-like-a-pro",
+            "alt": "混搭印花图片样例"
+          }
+        },
+        {
+          "id": 91,
+          "rank": 8,
+          "name": "houndstooth",
+          "nameZh": "千鸟格",
+          "gender": "中性",
+          "trendScore": 76,
+          "trendLabel": "稳定",
+          "applicableCategories": [
+            "大衣",
+            "外套",
+            "半裙"
+          ],
+          "reason": "houndstooth（千鸟格）经典格纹变体，适合 wool blend coat（羊毛混纺大衣）与半裙，40+接受度高但当日直接信号较弱。",
+          "sources": [
+            "冬季趋势媒体",
+            "Facebook（脸书）"
+          ],
+          "riskNote": null,
+          "ageSegment": [
+            "25-34",
+            "35-44",
+            "40+"
+          ],
+          "facebookSignal": "Facebook（脸书）未直接命中原词；40+讨论中 plaid（格纹）与 pinstripe（细条纹）更热，千鸟格作稳妥补充。",
+          "missingFields": [
+            "收藏量",
+            "加购量",
+            "销量"
+          ],
+          "image": {
+            "url": "https://image.sivillage.com/upload/C00001/goods/org/152/200807000816152.jpg?RS=990&SP=1",
+            "imageUrl": "https://image.sivillage.com/upload/C00001/goods/org/152/200807000816152.jpg?RS=990&SP=1",
+            "sourceUrl": "https://www.sivillage.com/goods/initDetailGoods.siv",
+            "alt": "千鸟格图片样例"
+          }
+        }
+      ],
+      "sourceStatuses": [
+        {
+          "id": 88,
+          "sourceName": "Facebook（脸书）用户讨论",
+          "status": "OK",
+          "itemCount": 100,
+          "detail": "两轮讨论检索：40+女装与40+男装各返回50条、展示25条；点赞与评论数只用返回的真实数字，只保留聚合结论。女装高热：pinstripe（细条纹）造型8300点赞/140评论、wide leg jeans（阔腿牛仔裤）2800点赞/570评论；男装高热：pinstripe shirt（细条纹衬衫）套装7400点赞/640评论、plaid shirt（格纹衬衫）叠穿1200点赞/290评论。"
+        },
+        {
+          "id": 89,
+          "sourceName": "Amazon Best Sellers（亚马逊畅销榜·第三方镜像）",
+          "status": "OK",
+          "itemCount": 100,
+          "detail": "webotee（第三方镜像站）服装总榜 Top 100（前100名）共100条，价格日期2026-12-28至2026-12-30，含女装与男装条目；未单独取到女装/男装独立子榜，性别信号来自总榜内条目。男装 fleece hoodie（抓绒连帽卫衣）居第1，女装 fleece lined tights（加绒连裤袜）两条链接7天分别上升137与230名。Amazon（亚马逊）官方站拒绝 AI（人工智能）代理直抓，故用第三方镜像真实排名。"
+        },
+        {
+          "id": 90,
+          "sourceName": "Google Trends（谷歌趋势）",
+          "status": "OK",
+          "itemCount": 10,
+          "detail": "RSS（订阅源）直抓成功10条（2026-12-30更新，最高5000+ searches（5000+搜索量）），当日榜单以体育与新闻为主，服装词未上榜；Trending Now（实时趋势）美国榜搜索快照同样以体育赛事为主。服装信号以 Year in Search 2026（2026年度搜索）年度清单补充：quarter-zip sweaters（四分之一拉链毛衣）居 How to style（如何搭配）第3、henley（亨利领上衣）第8。"
+        },
+        {
+          "id": 91,
+          "sourceName": "Etsy（手工电商平台）",
+          "status": "OK",
+          "itemCount": 10000,
+          "detail": "market（市场聚合）页直抓2页：cardigan sweater（开衫毛衣）与 custom quarter zip（定制四分之一拉链上衣），每页5,000+ items（5,000+在售商品），含真实价格样本（men's fair isle cardigan（男士费尔岛图案开衫）$39.06、men's fleece quarter-zip pullover（男士抓绒四分之一拉链套头衫）$32.99）；非官方销量榜，销量/收藏/加购不可得。"
+        },
+        {
+          "id": 92,
+          "sourceName": "Pinterest（图片社交平台）",
+          "status": "OK",
+          "itemCount": 6,
+          "detail": "Pinterest Predicts 2027（2027年度预测）官方页：plaid aesthetic（格纹美学）搜索+50%、plaid workwear（格纹工装）外链点击+155%、bomber jacket plaid（格纹飞行员夹克）收藏+170%、geometric fair isle vest（几何费尔岛针织背心）收藏+225%、striped rugby shirt outfit（条纹橄榄球衫穿搭）搜索+185%、alpine outfit（高山风穿搭）搜索+115%。"
+        },
+        {
+          "id": 93,
+          "sourceName": "竞品独立站",
+          "status": "OK",
+          "itemCount": 8,
+          "detail": "取得8条价格样本，含 Pendleton（彭德尔顿）男装2条、Quince（昆斯）女装、Everlane（埃弗兰）女装、Target（塔吉特）男装、Etsy（手工电商平台）卖家样本2条与第三方镜像样本；价格为搜索样本价，未逐一核实库存。"
+        },
+        {
+          "id": 94,
+          "sourceName": "冬季趋势媒体",
+          "status": "OK",
+          "itemCount": 6,
+          "detail": "冬季趋势信号含 argyle knit（菱格纹针织）、cable knit（绞花针织）、plaid skirt（格纹半裙）、faux fur trim（仿皮草饰边）、funnel neck（漏斗领）与 corduroy（灯芯绒）。"
+        },
+        {
+          "id": 95,
+          "sourceName": "搜索联想词",
+          "status": "DEGRADED",
+          "itemCount": 0,
+          "detail": "Amazon（亚马逊）/Bing（必应）联想词接口本次工具环境无法直接调用，未取得联想词原文；已用女装/男装/印花/40+四种子方向搜索结果短语替代并明确标注，不冒充联想词接口数据。"
+        }
+      ]
+    },
     {
       "report": {
         "date": "2026-12-30",
@@ -11,6 +4976,8 @@
         "generatedAt": "2026-12-30T01:06:53.244Z"
       },
       "dates": [
+        "2027-01-01",
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -2498,6 +7465,8 @@
         "generatedAt": "2026-12-29T05:48:01.854Z"
       },
       "dates": [
+        "2027-01-01",
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -4961,6 +9930,8 @@
         "generatedAt": "2026-12-28T15:10:49.155Z"
       },
       "dates": [
+        "2027-01-01",
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -7372,6 +12343,8 @@
         "generatedAt": "2026-12-27T12:47:44.639Z"
       },
       "dates": [
+        "2027-01-01",
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
